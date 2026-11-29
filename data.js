@@ -5,10 +5,10 @@
 /* items      : 各行のデータ。Claudeが返す塊をそのまま貼る     */
 
 window.CLASSROOM_DATA = {
-  fetchCheckedISO: "2026-11-28",
-  fetchCheckedTime: "21:35",
-  updateISO: "2026-11-28",
-  updateTime: "21:35",
+  fetchCheckedISO: "2026-11-29",
+  fetchCheckedTime: "11:38",
+  updateISO: "2026-11-29",
+  updateTime: "11:38",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
