@@ -5,10 +5,10 @@
 /* items      : 各行のデータ。Claudeが返す塊をそのまま貼る     */
 
 window.CLASSROOM_DATA = {
-  fetchCheckedISO: "2026-11-30",
-  fetchCheckedTime: "23:13",
-  updateISO: "2026-11-30",
-  updateTime: "23:13",
+  fetchCheckedISO: "2026-12-01",
+  fetchCheckedTime: "08:50",
+  updateISO: "2026-12-01",
+  updateTime: "08:50",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
@@ -738,6 +738,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'eiken-level-check-dec1', cat:'no', subject:'英語', thread:'82回生', poster:'中尾有子', posted:'12/1', optional:true, title:'英語検定申込者：受験級の確認', dateLabel:'申込者・至急確認', details:['クラスボックスにある申込名列表で自分の級を確認。間違いがあれば至急英語科教員に申し出る。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzODY4MjcxODgx' },
     { id:'loilo-history-asia-wakoku-dec7', cat:'hw', subject:'歴史', thread:'歴史', poster:'ロイロノート', posted:'11/30', title:'揺れ動くアジアと倭国', date:'2026-12-07', dateLabel:'12/7(月) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601991?tab=submissionBox', hasLink:true },
     { id:'geography-asia24-final-nov30', cat:'no', subject:'地理', thread:'地理', poster:'宮崎可奈子', posted:'11/30', title:'地理：期末テスト範囲と復習資料', dateLabel:'期末テスト準備', details:['アジア州のプリントNo.24までが試験範囲。おさらい問題だけでなく、プリントとスライドも確認する。','平野先生の北アメリカ州も忘れずに復習。No.24とおさらい問題のPDFを掲載。'], url:'https://classroom.google.com/c/ODY1MzU4MzYwMzcx/m/OTAxMzI5MzI2MjAz/details' },
     { id:'kanji-application-recovery-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/30', optional:true, title:'漢検申込：サイト復旧後に申込可能', dateLabel:'希望者・復旧後', details:['11/27夜、協会サイトへの不正アクセスの影響で申込できない状況が発生。学校の締切は過ぎているが、復旧後に申し込めばよいとの案内。復旧時刻や新たな締切は未発表。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODgzNzA3NTY1OTgz' },
