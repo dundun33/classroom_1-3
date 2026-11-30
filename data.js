@@ -6,9 +6,9 @@
 
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-11-30",
-  fetchCheckedTime: "17:01",
+  fetchCheckedTime: "21:05",
   updateISO: "2026-11-30",
-  updateTime: "17:01",
+  updateTime: "21:05",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
@@ -738,6 +738,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'loilo-history-asia-wakoku-dec7', cat:'hw', subject:'歴史', thread:'歴史', poster:'ロイロノート', posted:'11/30', title:'揺れ動くアジアと倭国', date:'2026-12-07', dateLabel:'12/7(月) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601991?tab=submissionBox', hasLink:true },
     { id:'geography-asia24-final-nov30', cat:'no', subject:'地理', thread:'地理', poster:'宮崎可奈子', posted:'11/30', title:'地理：期末テスト範囲と復習資料', dateLabel:'期末テスト準備', details:['アジア州のプリントNo.24までが試験範囲。おさらい問題だけでなく、プリントとスライドも確認する。','平野先生の北アメリカ州も忘れずに復習。No.24とおさらい問題のPDFを掲載。'], url:'https://classroom.google.com/c/ODY1MzU4MzYwMzcx/m/OTAxMzI5MzI2MjAz/details' },
     { id:'kanji-application-recovery-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/30', optional:true, title:'漢検申込：サイト復旧後に申込可能', dateLabel:'希望者・復旧後', details:['11/27夜、協会サイトへの不正アクセスの影響で申込できない状況が発生。学校の締切は過ぎているが、復旧後に申し込めばよいとの案内。復旧時刻や新たな締切は未発表。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODgzNzA3NTY1OTgz' },
     { id:'study-commons-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'11/30', optional:true, title:'Study Commons 12月予定', date:'2026-12-19', dateLabel:'12月の開室予定', details:['冬時間の通常開講は15:30〜18:30。12/1〜3は12:30〜15:30（12/1は中学生15:00まで）。','12/11・14・15は中学生利用なし。12/16〜18は12:30〜18:30で中学生は16:00まで。12/19は12:30〜15:30。冬休みの開室は1月の始業式前を予定。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzODYxNDQ2NDEy/details' },
@@ -745,7 +746,6 @@ window.CLASSROOM_DATA = {
     { id:'english-unit10-answer-nov30', cat:'no', subject:'英語', thread:'英語', poster:'本木綾子', posted:'11/30', title:'Unit 10 Test 解答', dateLabel:'学習資料', details:['解答PDFを掲載。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/m/ODkzODU3Mzc0Mzc1/details' },
     { id:'math-plane2-deadline-dec2', cat:'hw', subject:'数学', thread:'82回生', poster:'森本奈央', posted:'11/30', title:'平面図形（2）の合格締切', date:'2026-12-02', dateLabel:'12/2(水)まで', details:['今日持っている人は提出。12/2放課後は手渡しのみ受け付ける。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxNDM4NzEyNjUy' },
     { id:'kanji-test8-return-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/28', title:'漢字テスト⑧の返却・解答', date:'2026-11-30', dateLabel:'11/30(月) 終礼', details:['終礼で返却。解答はロイロノートの各クラス専用資料箱に掲載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxNDE2NzA0OTA5' },
-    { id:'loilo-home-food6-nov30', cat:'hw', subject:'家庭科', thread:'ロイロ', poster:'ロイロノート', posted:'11/27', optional:true, title:'食物No.6補足プリント', date:'2026-11-30', dateLabel:'11/30(月) 18:00・任意', details:['任意の提出。ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602002?tab=submissionBox', hasLink:true },
     { id:'mail-QBRFcKSEQG', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'11/27', mail:true, title:'中高一体化・一貫化：FAQ更新', dateLabel:'学校からの案内', details:['アンケートを踏まえてFAQを更新。土曜日の登校に関し、月2回程度の土曜休校日を設けると回答。','文化祭について、生徒との対話・検討状況と開催日程案をFAQに掲載。閲覧用パスワードは別メールで案内。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QBRFcKSEQG' },
     { id:'schedule-nov30-dec4', cat:'no', subject:'時間割', thread:'82回生', poster:'松本珠希', posted:'11/27', title:'11/30〜12/4の時間割【3組】', date:'2026-12-04', dateLabel:'11/30(月)〜12/4(金)', details:['11/30は体育・数学・社会・国語・社会・英語。12/1〜4は期末テスト。','元の週間表には木・金の日付に誤記があるため、曜日と期末試験日程に照合して表示。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzNzk2MjU0MDYw/details' },
     { id:'geography-asia21-23-nov27', cat:'hw', subject:'地理', thread:'地理', poster:'宮崎可奈子', posted:'11/27', title:'アジア州No.22：未提出者はロイロ提出', dateLabel:'週末の前半・未提出者', details:['No.22「自然環境」の未提出者は週末の前半にロイロへ提出。No.21〜23のプリントとおさらい問題も配信。'], url:'https://classroom.google.com/c/ODY1MzU4MzYwMzcx/m/ODkzODA5NTU2NTU5/details' },
