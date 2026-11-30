@@ -5,10 +5,10 @@
 /* items      : 各行のデータ。Claudeが返す塊をそのまま貼る     */
 
 window.CLASSROOM_DATA = {
-  fetchCheckedISO: "2026-11-29",
-  fetchCheckedTime: "11:38",
-  updateISO: "2026-11-29",
-  updateTime: "11:38",
+  fetchCheckedISO: "2026-11-30",
+  fetchCheckedTime: "09:24",
+  updateISO: "2026-11-30",
+  updateTime: "09:24",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
@@ -738,8 +738,8 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'math-plane2-deadline-dec2', cat:'hw', subject:'数学', thread:'82回生', poster:'森本奈央', posted:'11/30', title:'平面図形（2）の合格締切', date:'2026-12-02', dateLabel:'12/2(水)まで', details:['今日持っている人は提出。12/2放課後は手渡しのみ受け付ける。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxNDM4NzEyNjUy' },
     { id:'kanji-test8-return-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/28', title:'漢字テスト⑧の返却・解答', date:'2026-11-30', dateLabel:'11/30(月) 終礼', details:['終礼で返却。解答はロイロノートの各クラス専用資料箱に掲載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxNDE2NzA0OTA5' },
-    { id:'loilo-geography-palm-oil-nov30', cat:'hw', subject:'地理', thread:'地理', poster:'ロイロノート', posted:'11/27', title:'「植物油脂」「パーム油」を探せ', date:'2026-11-30', dateLabel:'11/30(月) 8:30 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/14489020?tab=submissionBox', hasLink:true },
     { id:'loilo-home-food6-nov30', cat:'hw', subject:'家庭科', thread:'ロイロ', poster:'ロイロノート', posted:'11/27', optional:true, title:'食物No.6補足プリント', date:'2026-11-30', dateLabel:'11/30(月) 18:00・任意', details:['任意の提出。ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602002?tab=submissionBox', hasLink:true },
     { id:'mail-QBRFcKSEQG', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'11/27', mail:true, title:'中高一体化・一貫化：FAQ更新', dateLabel:'学校からの案内', details:['アンケートを踏まえてFAQを更新。土曜日の登校に関し、月2回程度の土曜休校日を設けると回答。','文化祭について、生徒との対話・検討状況と開催日程案をFAQに掲載。閲覧用パスワードは別メールで案内。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QBRFcKSEQG' },
     { id:'schedule-nov30-dec4', cat:'no', subject:'時間割', thread:'82回生', poster:'松本珠希', posted:'11/27', title:'11/30〜12/4の時間割【3組】', date:'2026-12-04', dateLabel:'11/30(月)〜12/4(金)', details:['11/30は体育・数学・社会・国語・社会・英語。12/1〜4は期末テスト。','元の週間表には木・金の日付に誤記があるため、曜日と期末試験日程に照合して表示。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzNzk2MjU0MDYw/details' },
@@ -756,7 +756,6 @@ window.CLASSROOM_DATA = {
     { id:'english-final-scope-nov27', cat:'no', subject:'英語', thread:'英語', poster:'本木綾子', posted:'11/27', title:'2学期期末テスト範囲：英語・単語', date:'2026-12-02', dateLabel:'12/1(火) 英語・12/2(水) 英単語', details:['教科書テスト（100点・50分）：教科書p.103〜122（Program 9〜10）、Keyワークp.146〜177（宿題以外も範囲）、新中問14〜16章。','授業プリント（文法⑩〜⑯）、動詞変化表（過去形）、Frozen p.5まで、Unitテスト。','単語テスト（30点・10分）：Keyワークp.152・168。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/m/OTAxMzIxOTExNzQ4/details' },
     { id:'math-plane-more6-nov27', cat:'no', subject:'数学', thread:'数学', poster:'森本奈央', posted:'11/27', title:'平面図形 もっと（6）', dateLabel:'学習資料', details:['問題と解答のPDFを掲載。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/m/ODkwODA2ODIxMjUw/details' },
     { id:'math-plane2-nov27', cat:'no', subject:'数学', thread:'数学', poster:'森本奈央', posted:'11/27', title:'平面図形（2）', dateLabel:'学習資料', details:['問題と解答のPDFを掲載。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/m/ODk3MjkzMTc1MzQx/details' },
-    { id:'loilo-english-key-168-175-nov30', cat:'hw', subject:'英語', thread:'英語', poster:'ロイロノート', posted:'11/27', title:'Key p.168-169, p. 174-175', date:'2026-11-30', dateLabel:'11/30(月) 8:40 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602003?tab=submissionBox', hasLink:true },
     { id:'mail-QBQDSMKmrh', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'11/26', mail:true, optional:true, title:'漢検の申し込みについて', date:'2026-11-27', dateLabel:'11/27(金)まで・希望者', details:['漢検のインターネット申込は11/27中まで。団体申込は1000円割引。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QBQDSMKmrh' },
     { id:'oc-word-test-time-nov26', cat:'no', subject:'英語', thread:'82回生', poster:'本木綾子', posted:'11/26', title:'12/2 英単語・OCテスト時間変更', date:'2026-12-02', dateLabel:'12/2(水) 期末テスト', details:['テスト時間は30分から35分に変更。開始時刻の変更は発表されていません。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxMjQwOTQwODEx' },
     { id:'loilo-science-22-dec2', cat:'hw', subject:'理科', thread:'理科1分野', poster:'ロイロノート', posted:'11/26', title:'22 光の屈折2', date:'2026-12-02', dateLabel:'12/2(水) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601995?tab=submissionBox', hasLink:true },
