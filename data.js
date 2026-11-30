@@ -6,9 +6,9 @@
 
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-11-30",
-  fetchCheckedTime: "15:02",
+  fetchCheckedTime: "17:01",
   updateISO: "2026-11-30",
-  updateTime: "15:02",
+  updateTime: "17:01",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
@@ -738,6 +738,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'geography-asia24-final-nov30', cat:'no', subject:'地理', thread:'地理', poster:'宮崎可奈子', posted:'11/30', title:'地理：期末テスト範囲と復習資料', dateLabel:'期末テスト準備', details:['アジア州のプリントNo.24までが試験範囲。おさらい問題だけでなく、プリントとスライドも確認する。','平野先生の北アメリカ州も忘れずに復習。No.24とおさらい問題のPDFを掲載。'], url:'https://classroom.google.com/c/ODY1MzU4MzYwMzcx/m/OTAxMzI5MzI2MjAz/details' },
     { id:'kanji-application-recovery-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/30', optional:true, title:'漢検申込：サイト復旧後に申込可能', dateLabel:'希望者・復旧後', details:['11/27夜、協会サイトへの不正アクセスの影響で申込できない状況が発生。学校の締切は過ぎているが、復旧後に申し込めばよいとの案内。復旧時刻や新たな締切は未発表。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODgzNzA3NTY1OTgz' },
     { id:'study-commons-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'11/30', optional:true, title:'Study Commons 12月予定', date:'2026-12-19', dateLabel:'12月の開室予定', details:['冬時間の通常開講は15:30〜18:30。12/1〜3は12:30〜15:30（12/1は中学生15:00まで）。','12/11・14・15は中学生利用なし。12/16〜18は12:30〜18:30で中学生は16:00まで。12/19は12:30〜15:30。冬休みの開室は1月の始業式前を予定。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzODYxNDQ2NDEy/details' },
     { id:'jitsugyobu-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'宮地潤子', posted:'11/30', title:'中高実業部：12月営業予定', date:'2026-12-31', dateLabel:'12月の営業予定', details:['12/2・4・7・9・11・14・16・18は8:30〜13:30。12/5は中学説明会に出店。','通学靴の取扱いあり。サイズ交換等は事前連絡し、購入時の状態でレシートを添え7営業日以内に持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzODIwMDU4MTk4/details' },
