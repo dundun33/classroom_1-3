@@ -6,9 +6,9 @@
 
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-11-30",
-  fetchCheckedTime: "13:02",
+  fetchCheckedTime: "15:02",
   updateISO: "2026-11-30",
-  updateTime: "13:02",
+  updateTime: "15:02",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
@@ -738,6 +738,10 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'kanji-application-recovery-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/30', optional:true, title:'漢検申込：サイト復旧後に申込可能', dateLabel:'希望者・復旧後', details:['11/27夜、協会サイトへの不正アクセスの影響で申込できない状況が発生。学校の締切は過ぎているが、復旧後に申し込めばよいとの案内。復旧時刻や新たな締切は未発表。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODgzNzA3NTY1OTgz' },
+    { id:'study-commons-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'11/30', optional:true, title:'Study Commons 12月予定', date:'2026-12-19', dateLabel:'12月の開室予定', details:['冬時間の通常開講は15:30〜18:30。12/1〜3は12:30〜15:30（12/1は中学生15:00まで）。','12/11・14・15は中学生利用なし。12/16〜18は12:30〜18:30で中学生は16:00まで。12/19は12:30〜15:30。冬休みの開室は1月の始業式前を予定。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzODYxNDQ2NDEy/details' },
+    { id:'jitsugyobu-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'宮地潤子', posted:'11/30', title:'中高実業部：12月営業予定', date:'2026-12-31', dateLabel:'12月の営業予定', details:['12/2・4・7・9・11・14・16・18は8:30〜13:30。12/5は中学説明会に出店。','通学靴の取扱いあり。サイズ交換等は事前連絡し、購入時の状態でレシートを添え7営業日以内に持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzODIwMDU4MTk4/details' },
+    { id:'english-unit10-answer-nov30', cat:'no', subject:'英語', thread:'英語', poster:'本木綾子', posted:'11/30', title:'Unit 10 Test 解答', dateLabel:'学習資料', details:['解答PDFを掲載。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/m/ODkzODU3Mzc0Mzc1/details' },
     { id:'math-plane2-deadline-dec2', cat:'hw', subject:'数学', thread:'82回生', poster:'森本奈央', posted:'11/30', title:'平面図形（2）の合格締切', date:'2026-12-02', dateLabel:'12/2(水)まで', details:['今日持っている人は提出。12/2放課後は手渡しのみ受け付ける。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxNDM4NzEyNjUy' },
     { id:'kanji-test8-return-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/28', title:'漢字テスト⑧の返却・解答', date:'2026-11-30', dateLabel:'11/30(月) 終礼', details:['終礼で返却。解答はロイロノートの各クラス専用資料箱に掲載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxNDE2NzA0OTA5' },
     { id:'loilo-home-food6-nov30', cat:'hw', subject:'家庭科', thread:'ロイロ', poster:'ロイロノート', posted:'11/27', optional:true, title:'食物No.6補足プリント', date:'2026-11-30', dateLabel:'11/30(月) 18:00・任意', details:['任意の提出。ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602002?tab=submissionBox', hasLink:true },
@@ -756,7 +760,7 @@ window.CLASSROOM_DATA = {
     { id:'english-final-scope-nov27', cat:'no', subject:'英語', thread:'英語', poster:'本木綾子', posted:'11/27', title:'2学期期末テスト範囲：英語・単語', date:'2026-12-02', dateLabel:'12/1(火) 英語・12/2(水) 英単語', details:['教科書テスト（100点・50分）：教科書p.103〜122（Program 9〜10）、Keyワークp.146〜177（宿題以外も範囲）、新中問14〜16章。','授業プリント（文法⑩〜⑯）、動詞変化表（過去形）、Frozen p.5まで、Unitテスト。','単語テスト（30点・10分）：Keyワークp.152・168。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/m/OTAxMzIxOTExNzQ4/details' },
     { id:'math-plane-more6-nov27', cat:'no', subject:'数学', thread:'数学', poster:'森本奈央', posted:'11/27', title:'平面図形 もっと（6）', dateLabel:'学習資料', details:['問題と解答のPDFを掲載。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/m/ODkwODA2ODIxMjUw/details' },
     { id:'math-plane2-nov27', cat:'no', subject:'数学', thread:'数学', poster:'森本奈央', posted:'11/27', title:'平面図形（2）', dateLabel:'学習資料', details:['問題と解答のPDFを掲載。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/m/ODk3MjkzMTc1MzQx/details' },
-    { id:'mail-QBQDSMKmrh', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'11/26', mail:true, optional:true, title:'漢検の申し込みについて', date:'2026-11-27', dateLabel:'11/27(金)まで・希望者', details:['漢検のインターネット申込は11/27中まで。団体申込は1000円割引。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QBQDSMKmrh' },
+    { id:'mail-QBQDSMKmrh', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'11/26', mail:true, optional:true, title:'漢検の申し込みについて（旧案内）', date:'2026-11-27', dateLabel:'旧締切11/27・続報あり', details:['旧案内は11/27中まで。団体申込は1000円割引。11/30の続報では、サイト障害のため復旧後の申込が可能と案内。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QBQDSMKmrh' },
     { id:'oc-word-test-time-nov26', cat:'no', subject:'英語', thread:'82回生', poster:'本木綾子', posted:'11/26', title:'12/2 英単語・OCテスト時間変更', date:'2026-12-02', dateLabel:'12/2(水) 期末テスト', details:['テスト時間は30分から35分に変更。開始時刻の変更は発表されていません。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxMjQwOTQwODEx' },
     { id:'loilo-science-22-dec2', cat:'hw', subject:'理科', thread:'理科1分野', poster:'ロイロノート', posted:'11/26', title:'22 光の屈折2', date:'2026-12-02', dateLabel:'12/2(水) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601995?tab=submissionBox', hasLink:true },
     { id:'loilo-science-23-dec2', cat:'hw', subject:'理科', thread:'理科1分野', poster:'ロイロノート', posted:'11/26', title:'23 凸レンズによってできる像', date:'2026-12-02', dateLabel:'12/2(水) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601995?tab=submissionBox', hasLink:true },
@@ -4843,7 +4847,7 @@ window.CLASSROOM_DATA = {
     "dateLabel": "11/27(金) 申込締切・希望者",
     "details": [
       "2027/2/5(金)実施の漢字検定。昨年と異なりインターネットで申し込む。",
-      "11/27の日付が変わるまで申込可能。団体申込は1000円割引。余裕をもって手続きする。"
+      "旧締切は11/27。11/30の続報ではサイト障害のため復旧後の申込が可能。団体申込は1000円割引。"
     ],
     "url": "https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkxNDc0MjU3MDMx"
   },
