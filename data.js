@@ -6,9 +6,9 @@
 
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
-  fetchCheckedTime: "09:42",
+  fetchCheckedTime: "11:04",
   updateISO: "2026-12-01",
-  updateTime: "09:42",
+  updateTime: "11:04",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
