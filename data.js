@@ -6,9 +6,9 @@
 
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
-  fetchCheckedTime: "11:04",
+  fetchCheckedTime: "12:58",
   updateISO: "2026-12-01",
-  updateTime: "11:04",
+  updateTime: "12:58",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
@@ -738,6 +738,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'violin-practical-makeup-dec2', cat:'no', subject:'音楽', thread:'82回生', poster:'矢沢まどか', posted:'12/1', title:'バイオリン実技テスト未受験者', date:'2026-12-02', dateLabel:'12/2(水) 終礼後すぐ・1〜3組の未受験者', details:['声楽器楽室で受験。学年によって試験終了時間が異なるため、待ち時間は練習して待つ。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzODY3Mjk3NDYx' },
     { id:'eiken-level-check-dec1', cat:'no', subject:'英語', thread:'82回生', poster:'中尾有子', posted:'12/1', optional:true, title:'英語検定申込者：受験級の確認', dateLabel:'申込者・至急確認', details:['クラスボックスにある申込名列表で自分の級を確認。間違いがあれば至急英語科教員に申し出る。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzODY4MjcxODgx' },
     { id:'loilo-history-asia-wakoku-dec7', cat:'hw', subject:'歴史', thread:'歴史', poster:'ロイロノート', posted:'11/30', title:'揺れ動くアジアと倭国', date:'2026-12-07', dateLabel:'12/7(月) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601991?tab=submissionBox', hasLink:true },
     { id:'geography-asia24-final-nov30', cat:'no', subject:'地理', thread:'地理', poster:'宮崎可奈子', posted:'11/30', title:'地理：期末テスト範囲と復習資料', dateLabel:'期末テスト準備', details:['アジア州のプリントNo.24までが試験範囲。おさらい問題だけでなく、プリントとスライドも確認する。','平野先生の北アメリカ州も忘れずに復習。No.24とおさらい問題のPDFを掲載。'], url:'https://classroom.google.com/c/ODY1MzU4MzYwMzcx/m/OTAxMzI5MzI2MjAz/details' },
