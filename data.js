@@ -6,9 +6,9 @@
 
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
-  fetchCheckedTime: "15:05",
+  fetchCheckedTime: "17:01",
   updateISO: "2026-12-01",
-  updateTime: "15:05",
+  updateTime: "17:01",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
@@ -746,7 +746,7 @@ window.CLASSROOM_DATA = {
     { id:'study-commons-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'11/30', optional:true, title:'Study Commons 12月予定', date:'2026-12-19', dateLabel:'12月の開室予定', details:['冬時間の通常開講は15:30〜18:30。12/1〜3は12:30〜15:30（12/1は中学生15:00まで）。','12/11・14・15は中学生利用なし。12/16〜18は12:30〜18:30で中学生は16:00まで。12/19は12:30〜15:30。冬休みの開室は1月の始業式前を予定。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzODYxNDQ2NDEy/details' },
     { id:'jitsugyobu-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'宮地潤子', posted:'11/30', title:'中高実業部：12月営業予定', date:'2026-12-31', dateLabel:'12月の営業予定', details:['12/2・4・7・9・11・14・16・18は8:30〜13:30。12/5は中学説明会に出店。','通学靴の取扱いあり。サイズ交換等は事前連絡し、購入時の状態でレシートを添え7営業日以内に持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzODIwMDU4MTk4/details' },
     { id:'english-unit10-answer-nov30', cat:'no', subject:'英語', thread:'英語', poster:'本木綾子', posted:'11/30', title:'Unit 10 Test 解答', dateLabel:'学習資料', details:['解答PDFを掲載。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/m/ODkzODU3Mzc0Mzc1/details' },
-    { id:'math-plane2-deadline-dec2', cat:'hw', subject:'数学', thread:'82回生', poster:'森本奈央', posted:'11/30', title:'平面図形（2）の合格締切', date:'2026-12-02', dateLabel:'12/2(水)まで', details:['今日持っている人は提出。12/2放課後は手渡しのみ受け付ける。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxNDM4NzEyNjUy' },
+    { id:'math-plane2-deadline-dec2', cat:'hw', subject:'数学', thread:'数学', poster:'山口朋子', posted:'12/1', title:'平面図形（2）の合格締切', date:'2026-12-02', dateLabel:'12/2(水)まで', details:['未完了の人は12/2朝のうちに数研の棚へ提出。放課後は手渡しのみ。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/p/ODkzOTA4ODkyOTMx' },
     { id:'kanji-test8-return-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/28', title:'漢字テスト⑧の返却・解答', date:'2026-11-30', dateLabel:'11/30(月) 終礼', details:['終礼で返却。解答はロイロノートの各クラス専用資料箱に掲載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxNDE2NzA0OTA5' },
     { id:'mail-QBRFcKSEQG', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'11/27', mail:true, title:'中高一体化・一貫化：FAQ更新', dateLabel:'学校からの案内', details:['アンケートを踏まえてFAQを更新。土曜日の登校に関し、月2回程度の土曜休校日を設けると回答。','文化祭について、生徒との対話・検討状況と開催日程案をFAQに掲載。閲覧用パスワードは別メールで案内。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QBRFcKSEQG' },
     { id:'schedule-nov30-dec4', cat:'no', subject:'時間割', thread:'82回生', poster:'松本珠希', posted:'11/27', title:'11/30〜12/4の時間割【3組】', date:'2026-12-04', dateLabel:'11/30(月)〜12/4(金)', details:['11/30は体育・数学・社会・国語・社会・英語。12/1〜4は期末テスト。','元の週間表には木・金の日付に誤記があるため、曜日と期末試験日程に照合して表示。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzNzk2MjU0MDYw/details' },
@@ -4948,7 +4948,7 @@ window.CLASSROOM_DATA = {
     "date": "2026-12-03",
     "dateLabel": "12/2(水)・12/3(木) 数学テスト",
     "details": [
-      "平面図形：教科書p.158〜187・p.284〜286、完成ノートp.89〜120、プリント(1)(2)・もっと(1)〜(7)・抜粋No.1〜7。分度器機能のない定規とコンパスを持参。",
+      "平面図形：教科書p.158〜187・p.284〜286、完成ノートp.89〜120、プリント(1)(2)・もっと(1)〜(7)・抜粋No.1〜7。分度器機能のない定規とコンパスを持参。忘れても貸出なし。",
       "比例反比例の利用：教科書p.148〜152・p.282〜283、完成ノートp.73〜82、授業プリント(1)・もっと(1)〜(3)・抜粋No.1〜2。"
     ],
     "url": "https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/p/ODk3MzAxNjMzNDY5"
