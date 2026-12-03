@@ -7,8 +7,8 @@
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
-  updateISO: "2026-12-01",
-  updateTime: "17:01",
+  updateISO: "2026-12-03",
+  updateTime: "23:24",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
@@ -554,18 +554,18 @@ window.CLASSROOM_DATA = {
     "2026-12-04": {
       "kind": "practice",
       "title": "期末テスト／午後練習",
-      "time": "13:00〜16:00",
+      "time": "昼食後、揃い次第開始〜16:00",
       "place": "第3体育館",
-      "detail": "昼食持参",
-      "source": "11〜12月予定表（10/30配信）"
+      "detail": "昼食持参。冬休みの活動参加表を配布。欠席者もプリントを受け取る。",
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2026-12-05": {
-      "kind": "practice",
-      "title": "終日練習",
-      "time": "午前8:30〜12:00／午後13:00〜16:00",
+      "kind": "morning",
+      "title": "午前練習／午後入試体験会",
+      "time": "8:30〜12:00",
       "place": "第3体育館",
-      "detail": "入試体験会PM",
-      "source": "11〜12月予定表（10/30配信）"
+      "detail": "午後は入試体験会。",
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2026-12-07": {
       "kind": "practice",
@@ -584,12 +584,12 @@ window.CLASSROOM_DATA = {
       "source": "11〜12月予定表（10/30配信）"
     },
     "2026-12-11": {
-      "kind": "uncertain",
-      "title": "練習なし？",
+      "kind": "school",
+      "title": "練習なし",
       "time": "",
       "place": "",
-      "detail": "未確定",
-      "source": "11〜12月予定表（10/30配信）"
+      "detail": "",
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2026-12-12": {
       "kind": "school",
@@ -617,11 +617,11 @@ window.CLASSROOM_DATA = {
     },
     "2026-12-16": {
       "kind": "morning",
-      "title": "面接／午前練習・午後自主練",
+      "title": "面接／午前練習",
       "time": "8:30〜12:00",
       "place": "第3体育館",
       "detail": "",
-      "source": "11〜12月予定表（10/30配信）"
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2026-12-17": {
       "kind": "school",
@@ -641,11 +641,11 @@ window.CLASSROOM_DATA = {
     },
     "2026-12-19": {
       "kind": "morning",
-      "title": "午前練習（参考予定）",
+      "title": "午前練習",
       "time": "8:30〜12:00",
       "place": "第3体育館",
-      "detail": "冬休み活動は参考予定",
-      "source": "11〜12月予定表（10/30配信）"
+      "detail": "",
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2026-12-21": {
       "kind": "school",
@@ -681,69 +681,87 @@ window.CLASSROOM_DATA = {
     },
     "2026-12-25": {
       "kind": "practice",
-      "title": "終日練習（参考予定）",
-      "time": "午前8:30〜12:00／午後13:00〜16:00",
+      "title": "終日練習",
+      "time": "9:30〜16:00",
       "place": "第3体育館",
-      "detail": "冬休み活動は参考予定。",
-      "source": "11〜12月予定表（10/30配信）"
+      "detail": "9:30練習開始。",
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2026-12-28": {
       "kind": "practice",
-      "title": "終日練習（参考予定）",
-      "time": "午前8:30〜12:00／午後13:00〜16:00",
+      "title": "終日練習",
+      "time": "8:30〜16:00",
       "place": "第3体育館全面",
-      "detail": "冬休み活動は参考予定。午前はバレー部合同練習。",
-      "source": "11〜12月予定表（10/30配信）"
+      "detail": "午前はバレー部と合同、午後はバスケ部のみ。",
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2026-12-29": {
       "kind": "practice",
-      "title": "終日練習（参考予定）",
-      "time": "午前8:30〜12:00／午後13:00〜16:00",
+      "title": "終日練習",
+      "time": "9:30〜16:00",
       "place": "第3体育館全面",
-      "detail": "冬休み活動は参考予定。",
-      "source": "11〜12月予定表（10/30配信）"
+      "detail": "正門は9:00以降に開く。",
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2027-01-04": {
       "kind": "practice",
-      "title": "終日練習（参考予定）",
-      "time": "午前8:30〜12:00／午後13:00〜16:00",
-      "place": "",
-      "detail": "冬休み活動は参考予定",
-      "source": "11〜12月予定表（10/30配信）"
+      "title": "終日練習",
+      "time": "8:30〜16:00",
+      "place": "第3体育館",
+      "detail": "",
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2027-01-05": {
       "kind": "practice",
-      "title": "終日練習（参考予定）",
-      "time": "午前8:30〜12:00／午後13:00〜16:00",
-      "place": "",
-      "detail": "冬休み活動は参考予定",
-      "source": "11〜12月予定表（10/30配信）"
+      "title": "終日練習",
+      "time": "8:30〜16:00",
+      "place": "第2・第3体育館",
+      "detail": "",
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2027-01-06": {
       "kind": "practice",
-      "title": "終日練習（参考予定）",
-      "time": "午前8:30〜12:00／午後13:00〜16:00",
-      "place": "",
-      "detail": "冬休み活動は参考予定",
-      "source": "11〜12月予定表（10/30配信）"
+      "title": "午後練習",
+      "time": "12:00〜16:00",
+      "place": "第3体育館",
+      "detail": "",
+      "source": "12〜1月予定表（12/3配信）"
     },
     "2027-01-07": {
-      "kind": "practice",
-      "title": "終日練習（参考予定）",
-      "time": "午前8:30〜12:00／午後13:00〜16:00",
-      "place": "",
-      "detail": "冬休み活動は参考予定",
-      "source": "11〜12月予定表（10/30配信）"
-    }
+      "kind": "morning",
+      "title": "午前練習",
+      "time": "8:30〜12:00",
+      "place": "第3体育館",
+      "detail": "",
+      "source": "12〜1月予定表（12/3配信）"
+    },
+    "2027-01-09": {"kind": "practice", "title": "午後練習", "time": "13:00〜16:00", "place": "第3体育館", "detail": "", "source": "12〜1月予定表（12/3配信）"},
+    "2027-01-13": {"kind": "practice", "title": "練習", "time": "", "place": "第3体育館", "detail": "", "source": "12〜1月予定表（12/3配信）"},
+    "2027-01-15": {"kind": "practice", "title": "練習", "time": "", "place": "第3体育館", "detail": "2年自治選挙", "source": "12〜1月予定表（12/3配信）"},
+    "2027-01-16": {"kind": "morning", "title": "午前練習", "time": "8:30〜12:00", "place": "第3体育館", "detail": "3年能楽鑑賞会", "source": "12〜1月予定表（12/3配信）"},
+    "2027-01-18": {"kind": "practice", "title": "練習", "time": "", "place": "第2体育館", "detail": "", "source": "12〜1月予定表（12/3配信）"},
+    "2027-01-20": {"kind": "practice", "title": "練習", "time": "", "place": "第3体育館", "detail": "", "source": "12〜1月予定表（12/3配信）"},
+    "2027-01-23": {"kind": "morning", "title": "午前練習", "time": "8:30〜12:00", "place": "第3体育館", "detail": "午後自主練は未確定", "source": "12〜1月予定表（12/3配信）"},
+    "2027-01-25": {"kind": "practice", "title": "練習", "time": "", "place": "第2体育館", "detail": "", "source": "12〜1月予定表（12/3配信）"},
+    "2027-01-27": {"kind": "practice", "title": "練習", "time": "", "place": "第3体育館", "detail": "", "source": "12〜1月予定表（12/3配信）"}
   }
 },
   items: [
+    { id:'kanji-dec3', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/3', optional:true, title:'漢検申込再開：12/11までに申込・入金', date:'2026-12-11', dateLabel:'12/11(金)まで・希望者', details:['団体受検者マイページが再開。申込と受検料の支払いを12/11までに行う。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzOTc5Mjg5MDIy' },
+    { id:'mail-QC3GYFSNUr', cat:'no', subject:'国語', thread:'', poster:'保護者向けメール', posted:'12/3', mail:true, optional:true, title:'漢検の申込み再開について', date:'2026-12-11', dateLabel:'12/11(金)まで・希望者', details:['申込サービスが再開。未申込者は12/11までに申込・受検料の納入を行う。','協会から決済情報の漏洩はなかったとの案内。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QC3GYFSNUr' },
+    { id:'science-dec3', cat:'no', subject:'理科1分野', thread:'82回生', poster:'松本珠希', posted:'12/3', title:'理科1：未提出プリントとテスト返却', date:'2026-12-04', dateLabel:'12/4(金) 20:00まで・未提出者', details:['ロイロで提出する授業プリントの未提出分は12/4 20:00まで。期限後は未提出扱い。','テスト返しは理科D。1・3・5組は三角定規2枚を持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMDI5NjQzOTE0' },
+    { id:'supporters-brief-dec4', cat:'no', subject:'学校', thread:'82回生', poster:'馬場友紀', posted:'12/3', optional:true, title:'入試体験会サポーター説明', date:'2026-12-04', dateLabel:'12/4(金) 終礼清掃後すぐ', details:['12/5入試体験会の広報サポーターは理科Cに集合。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMDI1OTE3NjYy' },
+    { id:'winter-volunteer-dec4', cat:'no', subject:'学校', thread:'82回生', poster:'菊池菜々世', posted:'12/3', optional:true, title:'ウィンターボランティアの景品づくり', date:'2026-12-04', dateLabel:'12/4(金) 終礼清掃後・参加者', details:['昼食を持参して201に集合。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzOTM5MDE5OTg5' },
+    { id:'eiken-envelope-dec3', cat:'no', subject:'英語', thread:'82回生', poster:'中尾有子', posted:'12/3', optional:true, title:'英検申込封筒の返却', dateLabel:'受検者・試験終了まで', details:['領収印付きの申込封筒を返却。試験終了まで保管。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMDIyMjkyNzY3' },
+    { id:'japanese-double-dec2', cat:'no', subject:'国語', thread:'82回生', poster:'西出春菜', posted:'12/2', title:'国語ダブル：200字意見文の注意点', dateLabel:'試験勉強', details:['200字意見文の注意点をまとめた資料を資料箱に掲載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxODU0NjczNzU0' },
+    { id:'basket-dec3', cat:'no', subject:'部活', thread:'バスケ', poster:'山本昂宏', posted:'12/3', title:'バスケ：12/4練習と冬休み参加表', date:'2026-12-04', dateLabel:'12/4(金) 終礼清掃・昼食後', details:['昼食後、揃い次第練習開始。','冬休みの活動参加表を配布。練習を欠席する場合もプリントを受け取る。'], url:'https://classroom.google.com/c/MzI3NTczNzQyMTQy/p/OTAyMDQzMDg3NDcy' },
+    { id:'basket-dec-jan-dec3', cat:'no', subject:'部活', thread:'バスケ', poster:'山本昂宏', posted:'12/3', title:'バスケ：12月〜1月練習日程表', date:'2027-01-31', dateLabel:'12月〜1月', details:['12/5は午前練習、12/11は練習なし。12/25・29は9:30開始。','1/6は12:00〜16:00、1/7は8:30〜12:00。1/23午後の自主練は未確定。'], url:'https://classroom.google.com/c/MzI3NTczNzQyMTQy/m/OTAyMDQxMzg2NTc0/details' },
     { id:'violin-practical-makeup-dec2', cat:'no', subject:'音楽', thread:'82回生', poster:'矢沢まどか', posted:'12/1', title:'バイオリン実技テスト未受験者', date:'2026-12-02', dateLabel:'12/2(水) 終礼後すぐ・1〜3組の未受験者', details:['声楽器楽室で受験。学年によって試験終了時間が異なるため、待ち時間は練習して待つ。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzODY3Mjk3NDYx' },
     { id:'eiken-level-check-dec1', cat:'no', subject:'英語', thread:'82回生', poster:'中尾有子', posted:'12/1', optional:true, title:'英語検定申込者：受験級の確認', dateLabel:'申込者・至急確認', details:['クラスボックスにある申込名列表で自分の級を確認。間違いがあれば至急英語科教員に申し出る。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzODY4MjcxODgx' },
     { id:'loilo-history-asia-wakoku-dec7', cat:'hw', subject:'歴史', thread:'歴史', poster:'ロイロノート', posted:'11/30', title:'揺れ動くアジアと倭国', date:'2026-12-07', dateLabel:'12/7(月) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601991?tab=submissionBox', hasLink:true },
     { id:'geography-asia24-final-nov30', cat:'no', subject:'地理', thread:'地理', poster:'宮崎可奈子', posted:'11/30', title:'地理：期末テスト範囲と復習資料', dateLabel:'期末テスト準備', details:['アジア州のプリントNo.24までが試験範囲。おさらい問題だけでなく、プリントとスライドも確認する。','平野先生の北アメリカ州も忘れずに復習。No.24とおさらい問題のPDFを掲載。'], url:'https://classroom.google.com/c/ODY1MzU4MzYwMzcx/m/OTAxMzI5MzI2MjAz/details' },
-    { id:'kanji-application-recovery-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/30', optional:true, title:'漢検申込：サイト復旧後に申込可能', dateLabel:'希望者・復旧後', details:['11/27夜、協会サイトへの不正アクセスの影響で申込できない状況が発生。学校の締切は過ぎているが、復旧後に申し込めばよいとの案内。復旧時刻や新たな締切は未発表。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODgzNzA3NTY1OTgz' },
-    { id:'study-commons-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'11/30', optional:true, title:'Study Commons 12月予定', date:'2026-12-19', dateLabel:'12月の開室予定', details:['冬時間の通常開講は15:30〜18:30。12/1〜3は12:30〜15:30（12/1は中学生15:00まで）。','12/11・14・15は中学生利用なし。12/16〜18は12:30〜18:30で中学生は16:00まで。12/19は12:30〜15:30。冬休みの開室は1月の始業式前を予定。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzODYxNDQ2NDEy/details' },
+    { id:'kanji-application-recovery-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/30', optional:true, title:'漢検申込：サイト復旧後に申込可能', dateLabel:'希望者・復旧後', details:['11/27夜、協会サイトへの不正アクセスの影響で申込できない状況が発生。12/3にサービス再開の案内があり、申込・入金期限は12/11。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODgzNzA3NTY1OTgz' },
+    { id:'study-commons-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'11/30', optional:true, title:'Study Commons 12月予定', date:'2026-12-19', dateLabel:'12月の開室予定', details:['冬時間の通常開講は15:30〜18:30。12/1〜3は12:30〜15:30（12/1は中学生15:00まで）。','12/11・14・15は中学生利用なし。12/16〜18は12:30〜18:30で中学生は16:00まで。12/19は11:00〜14:00（12/3修正）。冬休みの開室は1月の始業式前を予定。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzOTc3OTU5ODEw/details' },
     { id:'jitsugyobu-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'宮地潤子', posted:'11/30', title:'中高実業部：12月営業予定', date:'2026-12-31', dateLabel:'12月の営業予定', details:['12/2・4・7・9・11・14・16・18は8:30〜13:30。12/5は中学説明会に出店。','通学靴の取扱いあり。サイズ交換等は事前連絡し、購入時の状態でレシートを添え7営業日以内に持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzODIwMDU4MTk4/details' },
     { id:'english-unit10-answer-nov30', cat:'no', subject:'英語', thread:'英語', poster:'本木綾子', posted:'11/30', title:'Unit 10 Test 解答', dateLabel:'学習資料', details:['解答PDFを掲載。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/m/ODkzODU3Mzc0Mzc1/details' },
     { id:'math-plane2-deadline-dec2', cat:'hw', subject:'数学', thread:'数学', poster:'山口朋子', posted:'12/1', title:'平面図形（2）の合格締切', date:'2026-12-02', dateLabel:'12/2(水)まで', details:['未完了の人は12/2朝のうちに数研の棚へ提出。放課後は手渡しのみ。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/p/ODkzOTA4ODkyOTMx' },
@@ -765,9 +783,7 @@ window.CLASSROOM_DATA = {
     { id:'math-plane2-nov27', cat:'no', subject:'数学', thread:'数学', poster:'森本奈央', posted:'11/27', title:'平面図形（2）', dateLabel:'学習資料', details:['問題と解答のPDFを掲載。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/m/ODk3MjkzMTc1MzQx/details' },
     { id:'mail-QBQDSMKmrh', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'11/26', mail:true, optional:true, title:'漢検の申し込みについて（旧案内）', date:'2026-11-27', dateLabel:'旧締切11/27・続報あり', details:['旧案内は11/27中まで。団体申込は1000円割引。11/30の続報では、サイト障害のため復旧後の申込が可能と案内。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QBQDSMKmrh' },
     { id:'oc-word-test-time-nov26', cat:'no', subject:'英語', thread:'82回生', poster:'本木綾子', posted:'11/26', title:'12/2 英単語・OCテスト時間変更', date:'2026-12-02', dateLabel:'12/2(水) 期末テスト', details:['テスト時間は30分から35分に変更。開始時刻の変更は発表されていません。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxMjQwOTQwODEx' },
-    { id:'loilo-science-22-dec2', cat:'hw', subject:'理科', thread:'理科1分野', poster:'ロイロノート', posted:'11/26', title:'22 光の屈折2', date:'2026-12-02', dateLabel:'12/2(水) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601995?tab=submissionBox', hasLink:true },
-    { id:'loilo-science-23-dec2', cat:'hw', subject:'理科', thread:'理科1分野', poster:'ロイロノート', posted:'11/26', title:'23 凸レンズによってできる像', date:'2026-12-02', dateLabel:'12/2(水) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601995?tab=submissionBox', hasLink:true },
-    { id:'saijiki-dec3-nov26', cat:'hw', subject:'国語', thread:'ロイロ', poster:'西出春菜', posted:'11/26', title:'歳時記ノートをロイロに提出', date:'2026-12-03', dateLabel:'12/3(木) 15:00 提出', details:['9・10・11月に季節で感じたことを、3か月分で3ページ以上書いて提出。ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601990?tab=submissionBox', hasLink:true },
+
     { id:'japanese-w-final-nov26', cat:'no', subject:'国語', thread:'82回生', poster:'西出春菜', posted:'11/26', title:'国語ダブル：期末テスト', date:'2026-12-03', dateLabel:'12/3(木) 期末テスト', details:['200字の意見文を出題。これまでの意見文を見直して練習する。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxMjQ4MTI1MTQz' },
     { id:'finland-briefing-nov27', cat:'no', subject:'学校', thread:'82回生', poster:'Matthew Collins', posted:'11/26', optional:true, title:'フィンランド交流会参加者への説明会', date:'2026-11-27', dateLabel:'11/27(金) 15:40', details:['リーフラボで説明会。出席できない場合はLLで直接またはロイロノートのメッセージでCollins先生に連絡。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkxNjM5MDA0NTU2' },
     { id:'violin-return-dec1', cat:'hw', subject:'音楽', thread:'82回生', poster:'矢沢まどか', posted:'11/26', title:'貸出バイオリンの返却', date:'2026-12-01', dateLabel:'12/1(火)まで・貸出者', details:['音楽会練習週間に備え、借りている生徒は返却手続きをする。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxMjQxNzE5OTE2' },
