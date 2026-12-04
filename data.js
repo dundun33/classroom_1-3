@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-04",
-  updateTime: "07:15",
+  updateTime: "10:08",
   timetable: {
   "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
   "days": [
@@ -747,6 +747,9 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'sogaku-audition-jan27-dec4', cat:'no', subject:'音楽', thread:'82回生', poster:'矢沢まどか', posted:'12/4', optional:true, title:'式典の奏楽オーディション：12/18まで応募', date:'2027-01-27', dateLabel:'応募12/18(金)まで・審査1/27(水)昼休み', details:['始業式・終業式などの奏者を募集。クラシック音楽で5分以内程度の曲が望ましい。','1/27昼休みに声楽器楽室でオーディション。ロイロのヴァイオリン資料箱の案内を参考に音楽科へ応募。','演奏者全員の学年・クラス・番号・氏名、作曲者と作品名、編成、演奏時間を知らせる。詳細は後日配信。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODYxNjU5NTczNjI2' },
+    { id:'menu-project-dec5', cat:'no', subject:'学校', thread:'82回生', poster:'遠山弥生', posted:'12/4', optional:true, title:'メニュー開発プロジェクト第1回講座', date:'2026-12-05', dateLabel:'12/5(土) 13:00〜16:00・参加者', details:['サクラボで開催。iPadと筆記用具を持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzOTQ2MTM1NTM4' },
+    { id:'music-committee-dec4', cat:'no', subject:'音楽', thread:'82回生', poster:'阿佐美優子', posted:'12/4', title:'音楽会行事委員：練習と並び方の伝達', date:'2026-12-04', dateLabel:'12/4(金) 終礼', details:['音楽会行事委員は、来週の音楽会練習と並び方を終礼で伝達。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMDQxNTAwMDY3' },
     { id:'kanji-dec3', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/3', optional:true, title:'漢検申込再開：12/11までに申込・入金', date:'2026-12-11', dateLabel:'12/11(金)まで・希望者', details:['団体受検者マイページが再開。申込と受検料の支払いを12/11までに行う。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzOTc5Mjg5MDIy' },
     { id:'mail-QC3GYFSNUr', cat:'no', subject:'国語', thread:'', poster:'保護者向けメール', posted:'12/3', mail:true, optional:true, title:'漢検の申込み再開について', date:'2026-12-11', dateLabel:'12/11(金)まで・希望者', details:['申込サービスが再開。未申込者は12/11までに申込・受検料の納入を行う。','協会から決済情報の漏洩はなかったとの案内。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QC3GYFSNUr' },
     { id:'science-dec3', cat:'no', subject:'理科1分野', thread:'82回生', poster:'松本珠希', posted:'12/3', title:'理科1：未提出プリントとテスト返却', date:'2026-12-04', dateLabel:'12/4(金) 20:00まで・未提出者', details:['ロイロで提出する授業プリントの未提出分は12/4 20:00まで。期限後は未提出扱い。','テスト返しは理科D。1・3・5組は三角定規2枚を持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMDI5NjQzOTE0' },
@@ -4691,7 +4694,7 @@ window.CLASSROOM_DATA = {
     "dateLabel": "12/4(金) 全校学級投票",
     "details": [
       "2学期制への移行に伴う生徒会規約改正案が代表委員会で可決。",
-      "12/4の投票前に、改正案を読んで確認する。"
+      "12/4の投票前に改正案を確認。12/4追記で質疑応答記録を追加。"
     ],
     "url": "https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkxNDc1Mjc5MDgy"
   },
