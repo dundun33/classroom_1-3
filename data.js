@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-04",
-  updateTime: "15:05",
+  updateTime: "17:01",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'mail-QC3ICwZ4AM', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/4', mail:true, optional:true, title:'十月祭の行事写真：インターネット販売', date:'2027-01-12', dateLabel:'12/4(金)〜1/12(火)・希望者', details:['写真業者のサイトで十月祭のスナップ写真を販売。登録済みの方は既存アカウントを利用。','購入は自身の子どもが写っている写真に限り、SNS等での二次利用は不可。','自宅へ郵送、送料は各家庭負担。購入方法と学年別の認証キーは保護者向けメールの添付資料を確認。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QC3ICwZ4AM' },
     { id:'schedule-dec7', cat:'no', subject:'時間割', thread:'82回生', poster:'松本珠希', posted:'12/4', title:'12/7〜12/12の時間割【3組】', date:'2026-12-12', dateLabel:'12/7(月)〜12/12(土)', details:['音楽会に向けて火・水・金に合唱練習、火曜3・4時間目は並び方。土曜は音楽会。','1時間目が音楽の授業の日は8:45教室朝礼。朝食をしっかりとり、昼食も普段より多めに。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/OTAxNjkwMjQ5NTg2/details' },
     { id:'japanese-notebooks-dec4', cat:'hw', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/4', title:'漢字ノート・スピーチノートの提出', dateLabel:'テスト返しの日', details:['漢字ノートとスピーチノートをテスト返しの日に回収。日付は連絡本文に明記なし。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMjA4NzgzNjgy' },
     { id:'art-extra-dec7', cat:'no', subject:'美術', thread:'82回生', poster:'芝咲耶子', posted:'12/4', title:'美術：朝・昼の補習', date:'2026-12-10', dateLabel:'12/7(月)〜12/10(木) 朝・昼', details:['朝・昼に補習可。今学期中にアキーラの彩色に入れるよう進める。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMjA0NzQyNzcz' },
