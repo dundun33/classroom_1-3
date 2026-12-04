@@ -8,76 +8,190 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-04",
-  updateTime: "10:08",
+  updateTime: "13:25",
   timetable: {
-  "label": "11/30(月)〜12/4(金)・火〜金は期末テスト",
+  "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
     {
       "n": "月",
-      "md": "11/30",
-      "iso": "2026-11-30"
+      "md": "12/7",
+      "iso": "2026-12-07"
     },
     {
       "n": "火",
-      "md": "12/1",
-      "iso": "2026-12-01"
+      "md": "12/8",
+      "iso": "2026-12-08"
     },
     {
       "n": "水",
-      "md": "12/2",
-      "iso": "2026-12-02"
+      "md": "12/9",
+      "iso": "2026-12-09"
     },
     {
       "n": "木",
-      "md": "12/3",
-      "iso": "2026-12-03"
+      "md": "12/10",
+      "iso": "2026-12-10"
     },
     {
       "n": "金",
-      "md": "12/4",
-      "iso": "2026-12-04"
+      "md": "12/11",
+      "iso": "2026-12-11"
+    },
+    {
+      "n": "土",
+      "md": "12/12",
+      "iso": "2026-12-12"
     }
   ],
   "rows": [
     [
-      { "s": "体", "t": "佐々木・齋藤", "r": "プール" },
-      { "s": "英語テスト", "time": "8:50〜9:40", "test": true, "ref": "english-final-scope-nov27" },
-      { "s": "数学（平面図形）テスト", "time": "8:50〜9:45", "test": true, "ref": "math-final-scope-nov25" },
-      { "s": "理科1テスト", "time": "8:50〜9:25", "test": true, "ref": "science1-final-scope-nov20" },
-      { "s": "社会テスト", "time": "8:50〜9:20", "test": true, "ref": "final-exams-dec2026" }
+      {
+        "s": "学活",
+        "t": "担任",
+        "r": "HR",
+        "rs": 3
+      },
+      {
+        "s": "Vn",
+        "r": "南ホール"
+      },
+      {
+        "s": "合唱",
+        "r": "大ホール",
+        "rs": 2
+      },
+      {
+        "s": "国",
+        "t": "鈴木",
+        "r": "HR",
+        "mk": "ノート提出",
+        "ref": "japanese-notebooks-dec4"
+      },
+      {
+        "s": "体",
+        "t": "石井",
+        "r": "HR"
+      },
+      {
+        "s": "音楽会",
+        "rs": 6,
+        "ref": "schedule-dec7"
+      }
     ],
     [
-      { "s": "数", "t": "森本", "r": "HR" },
-      { "s": "社会テスト", "time": "9:55〜10:35", "test": true, "ref": "final-exams-dec2026" },
-      { "s": "理科2テスト", "time": "10:00〜10:40", "test": true, "ref": "science2-final-scope-nov21" },
-      { "s": "国語テスト", "time": "9:40〜10:30", "test": true, "ref": "japanese-w-final-nov26" },
-      { "s": "技家テスト", "time": "9:35〜10:05", "test": true, "ref": "final-exams-dec2026" }
-    ],
-    [
-      { "s": "社", "t": "宮崎", "r": "HR" },
-      { "s": "国語テスト", "time": "10:50〜11:40", "test": true, "ref": "japanese-suzuki-final-nov27" },
-      { "s": "英単語・OCテスト", "time": "10:55開始予定・35分", "test": true, "ref": "oc-word-test-time-nov26" },
-      { "s": "数学（比例反比例）テスト", "time": "10:45〜11:25", "test": true, "ref": "math-final-scope-nov25" },
-      { "s": "試験予定なし", "rs": 4 }
-    ],
-    [
-      { "s": "国", "t": "秋山・西出", "r": "HR/404" },
-      { "s": "試験予定なし", "rs": 3 },
-      { "s": "試験予定なし", "rs": 3 },
-      { "s": "試験予定なし", "rs": 3 },
+      null,
+      {
+        "s": "数",
+        "t": "森本",
+        "r": "HR"
+      },
+      null,
+      {
+        "s": "理",
+        "t": "松本",
+        "r": "HR",
+        "mk": "三角定規2枚",
+        "ref": "science-dec3"
+      },
+      {
+        "s": "家／学",
+        "t": "菊池／担任",
+        "r": "HR"
+      },
       null
     ],
     [
-      { "s": "社", "t": "馬場", "r": "HR" }, null, null, null, null
+      null,
+      {
+        "s": "並び方",
+        "r": "第1体育館",
+        "rs": 2
+      },
+      {
+        "s": "英",
+        "t": "コリンズ",
+        "r": "HR"
+      },
+      {
+        "s": "Vn",
+        "r": "南ホール"
+      },
+      {
+        "s": "合唱",
+        "r": "大ホール",
+        "rs": 2
+      },
+      null
     ],
     [
-      { "s": "英", "t": "平岡・本木", "r": "HR/401" }, null, null, null, null
+      {
+        "s": "国",
+        "t": "秋山・秦野",
+        "r": "HR"
+      },
+      null,
+      {
+        "s": "Vn",
+        "r": "南ホール"
+      },
+      {
+        "s": "理",
+        "t": "大越",
+        "r": "HR"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "s": "英",
+        "t": "本木",
+        "r": "HR"
+      },
+      {
+        "s": "合唱",
+        "r": "大ホール",
+        "rs": 2
+      },
+      {
+        "s": "学活",
+        "t": "担任",
+        "r": "HR"
+      },
+      {
+        "s": "美",
+        "t": "芝",
+        "r": "HR"
+      },
+      {
+        "s": "4時間授業",
+        "rs": 2
+      },
+      null
+    ],
+    [
+      {
+        "s": "体",
+        "t": "新谷",
+        "r": "2体"
+      },
+      null,
+      {
+        "s": "自治の会"
+      },
+      {
+        "s": "社／社",
+        "t": "馬場／宮崎",
+        "r": "HR"
+      },
+      null,
+      null
     ]
   ]
 },
   basketball: {
   "start": "2026-09-01",
-  "end": "2027-01-07",
+  "end": "2027-01-29",
   "events": {
     "2026-09-07": {
       "kind": "off",
@@ -747,6 +861,9 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'schedule-dec7', cat:'no', subject:'時間割', thread:'82回生', poster:'松本珠希', posted:'12/4', title:'12/7〜12/12の時間割【3組】', date:'2026-12-12', dateLabel:'12/7(月)〜12/12(土)', details:['音楽会に向けて火・水・金に合唱練習、火曜3・4時間目は並び方。土曜は音楽会。','1時間目が音楽の授業の日は8:45教室朝礼。朝食をしっかりとり、昼食も普段より多めに。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/OTAxNjkwMjQ5NTg2/details' },
+    { id:'japanese-notebooks-dec4', cat:'hw', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/4', title:'漢字ノート・スピーチノートの提出', dateLabel:'テスト返しの日', details:['漢字ノートとスピーチノートをテスト返しの日に回収。日付は連絡本文に明記なし。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMjA4NzgzNjgy' },
+    { id:'art-extra-dec7', cat:'no', subject:'美術', thread:'82回生', poster:'芝咲耶子', posted:'12/4', title:'美術：朝・昼の補習', date:'2026-12-10', dateLabel:'12/7(月)〜12/10(木) 朝・昼', details:['朝・昼に補習可。今学期中にアキーラの彩色に入れるよう進める。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMjA0NzQyNzcz' },
     { id:'sogaku-audition-jan27-dec4', cat:'no', subject:'音楽', thread:'82回生', poster:'矢沢まどか', posted:'12/4', optional:true, title:'式典の奏楽オーディション：12/18まで応募', date:'2027-01-27', dateLabel:'応募12/18(金)まで・審査1/27(水)昼休み', details:['始業式・終業式などの奏者を募集。クラシック音楽で5分以内程度の曲が望ましい。','1/27昼休みに声楽器楽室でオーディション。ロイロのヴァイオリン資料箱の案内を参考に音楽科へ応募。','演奏者全員の学年・クラス・番号・氏名、作曲者と作品名、編成、演奏時間を知らせる。詳細は後日配信。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODYxNjU5NTczNjI2' },
     { id:'menu-project-dec5', cat:'no', subject:'学校', thread:'82回生', poster:'遠山弥生', posted:'12/4', optional:true, title:'メニュー開発プロジェクト第1回講座', date:'2026-12-05', dateLabel:'12/5(土) 13:00〜16:00・参加者', details:['サクラボで開催。iPadと筆記用具を持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzOTQ2MTM1NTM4' },
     { id:'music-committee-dec4', cat:'no', subject:'音楽', thread:'82回生', poster:'阿佐美優子', posted:'12/4', title:'音楽会行事委員：練習と並び方の伝達', date:'2026-12-04', dateLabel:'12/4(金) 終礼', details:['音楽会行事委員は、来週の音楽会練習と並び方を終礼で伝達。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMDQxNTAwMDY3' },
