@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-04",
-  updateTime: "13:25",
+  updateTime: "15:05",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -4811,9 +4811,11 @@ window.CLASSROOM_DATA = {
     "dateLabel": "12/4(金) 全校学級投票",
     "details": [
       "2学期制への移行に伴う生徒会規約改正案が代表委員会で可決。",
-      "12/4の投票前に改正案を確認。12/4追記で質疑応答記録を追加。"
+      "12/4の投票前に改正案を確認。12/4追記で質疑応答記録を追加。",
+      "十月祭の委員会準備は係ごとに対応。自治活動の役職人数は来年度の実施後に検討する。"
     ],
-    "url": "https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkxNDc1Mjc5MDgy"
+    "url": "https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkxNDc1Mjc5MDgy",
+    "hasLink": true
   },
   {
     "id": "dream-notebook-dec9",
