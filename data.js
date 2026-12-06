@@ -7,8 +7,8 @@
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
-  updateISO: "2026-12-05",
-  updateTime: "07:33",
+  updateISO: "2026-12-06",
+  updateTime: "11:51",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -879,7 +879,7 @@ window.CLASSROOM_DATA = {
     { id:'basket-dec-jan-dec3', cat:'no', subject:'部活', thread:'バスケ', poster:'山本昂宏', posted:'12/3', title:'バスケ：12月〜1月練習日程表', date:'2027-01-31', dateLabel:'12月〜1月', details:['12/5は午前練習、12/11は練習なし。12/25・29は9:30開始。','1/6は12:00〜16:00、1/7は8:30〜12:00。1/23午後の自主練は未確定。'], url:'https://classroom.google.com/c/MzI3NTczNzQyMTQy/m/OTAyMDQxMzg2NTc0/details' },
     { id:'violin-practical-makeup-dec2', cat:'no', subject:'音楽', thread:'82回生', poster:'矢沢まどか', posted:'12/1', title:'バイオリン実技テスト未受験者', date:'2026-12-02', dateLabel:'12/2(水) 終礼後すぐ・1〜3組の未受験者', details:['声楽器楽室で受験。学年によって試験終了時間が異なるため、待ち時間は練習して待つ。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzODY3Mjk3NDYx' },
     { id:'eiken-level-check-dec1', cat:'no', subject:'英語', thread:'82回生', poster:'中尾有子', posted:'12/1', optional:true, title:'英語検定申込者：受験級の確認', dateLabel:'申込者・至急確認', details:['クラスボックスにある申込名列表で自分の級を確認。間違いがあれば至急英語科教員に申し出る。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzODY4MjcxODgx' },
-    { id:'loilo-history-asia-wakoku-dec7', cat:'hw', subject:'歴史', thread:'歴史', poster:'ロイロノート', posted:'11/30', title:'揺れ動くアジアと倭国', date:'2026-12-07', dateLabel:'12/7(月) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601991?tab=submissionBox', hasLink:true },
+    { id:'loilo-history-asia-wakoku-dec7', cat:'hw', subject:'歴史', thread:'歴史', poster:'ロイロノート', posted:'11/30', title:'揺れ動くアジアと倭国', date:'2026-12-07', dateLabel:'12/7(月) 19:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601991?tab=submissionBox', hasLink:true },
     { id:'geography-asia24-final-nov30', cat:'no', subject:'地理', thread:'地理', poster:'宮崎可奈子', posted:'11/30', title:'地理：期末テスト範囲と復習資料', dateLabel:'期末テスト準備', details:['アジア州のプリントNo.24までが試験範囲。おさらい問題だけでなく、プリントとスライドも確認する。','平野先生の北アメリカ州も忘れずに復習。No.24とおさらい問題のPDFを掲載。'], url:'https://classroom.google.com/c/ODY1MzU4MzYwMzcx/m/OTAxMzI5MzI2MjAz/details' },
     { id:'kanji-application-recovery-nov30', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/30', optional:true, title:'漢検申込：サイト復旧後に申込可能', dateLabel:'希望者・復旧後', details:['11/27夜、協会サイトへの不正アクセスの影響で申込できない状況が発生。12/3にサービス再開の案内があり、申込・入金期限は12/11。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODgzNzA3NTY1OTgz' },
     { id:'study-commons-dec2026', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'11/30', optional:true, title:'Study Commons 12月予定', date:'2026-12-19', dateLabel:'12月の開室予定', details:['冬時間の通常開講は15:30〜18:30。12/1〜3は12:30〜15:30（12/1は中学生15:00まで）。','12/11・14・15は中学生利用なし。12/16〜18は12:30〜18:30で中学生は16:00まで。12/19は11:00〜14:00（12/3修正）。冬休みの開室は1月の始業式前を予定。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzOTc3OTU5ODEw/details' },
