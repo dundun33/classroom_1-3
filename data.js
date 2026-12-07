@@ -7,8 +7,8 @@
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
-  updateISO: "2026-12-06",
-  updateTime: "14:29",
+  updateISO: "2026-12-07",
+  updateTime: "19:01",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,13 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'loilo-term2-dec11', cat:'hw', subject:'学活・総合', thread:'ロイロ', poster:'ロイロノート', posted:'12/7', title:'2学期のまとめ🎄', date:'2026-12-11', dateLabel:'12/11(金) 15:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602005?tab=submissionBox', hasLink:true },
+    { id:'health-news-dec7', cat:'no', subject:'保健', thread:'82回生', poster:'西田早苗', posted:'12/7', title:'保健だよりNo.5：健康手帳の確認', date:'2027-01-08', dateLabel:'始業式に提出', details:['健康手帳は終業式までに返却。連絡先や保健調査、健康診断結果などを確認し、必要な受診・測定を行う。','保護者の確認印を受け、始業式に担任へ提出。健康づくりプロジェクトや栄養についても掲載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzOTA4OTc0Mzg1/details' },
+    { id:'english-irregular-term3-dec7', cat:'no', subject:'英語', thread:'英語', poster:'本木綾子', posted:'12/7', title:'3学期の不規則動詞活用テスト', dateLabel:'冬休みの学習', details:['新中問の最終ページにある不規則動詞の活用を冬休み中に覚える。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/m/OTAyMjIzMTA5NDc0/details' },
+    { id:'finance-sorting-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'松本珠希', posted:'12/7', title:'経理部：回収品の仕分け', date:'2026-12-09', dateLabel:'12/9(水) 自治の会・担当係', details:['各クラスのインクカートリッジ・ベルマーク・コンタクトレンズケースを理科Aへ持参し、係ごとに仕分け。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNDQ0MzUzMTE2' },
+    { id:'council-dec9-dec7', cat:'no', subject:'学校', thread:'82回生', poster:'山本昂宏', posted:'12/7', title:'生徒会総務：自治の会と地域清掃', date:'2026-12-09', dateLabel:'12/9(水) 自治の会', details:['各クラス全校委員は夢ノートを回収して自治の会へ持参。','1年生の四部部長は代表委員会に出席。難しい場合は副部長が出席。','地域自治会と行う清掃活動は希望者を募集。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNDQwMzAzNzI3' },
+    { id:'bouquet-return-dec7', cat:'no', subject:'学校', thread:'82回生', poster:'河本恵理子', posted:'12/7', title:'学芸部：Bouquetの返却', date:'2026-12-07', dateLabel:'12/7(月)中・学芸部', details:['掲示された夏休み課題「Bouquet」の各クラス分を外し、国語科教員へ返却。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzOTgxMzAzMzc1' },
+    { id:'volunteer-hook-dec7', cat:'no', subject:'学校', thread:'82回生', poster:'菊池菜々世', posted:'12/7', title:'景品づくり：かぎ針の確認', dateLabel:'参加者・当面の間', details:['景品づくり後にかぎ針が数本見当たらないため、誤って持ち帰った人は菊池先生に届ける。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MDU1MTc1ODg2' },
     { id:'mail-QC3ICwZ4AM', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/4', mail:true, optional:true, title:'十月祭の行事写真：インターネット販売', date:'2027-01-12', dateLabel:'12/4(金)〜1/12(火)・希望者', details:['写真業者のサイトで十月祭のスナップ写真を販売。登録済みの方は既存アカウントを利用。','購入は自身の子どもが写っている写真に限り、SNS等での二次利用は不可。','自宅へ郵送、送料は各家庭負担。購入方法と学年別の認証キーは保護者向けメールの添付資料を確認。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QC3ICwZ4AM' },
     { id:'schedule-dec7', cat:'no', subject:'時間割', thread:'82回生', poster:'松本珠希', posted:'12/4', title:'12/7〜12/12の時間割【3組】', date:'2026-12-12', dateLabel:'12/7(月)〜12/12(土)', details:['音楽会に向けて火・水・金に合唱練習、火曜3・4時間目は並び方。土曜は音楽会。','1時間目が音楽の授業の日は8:45教室朝礼。朝食をしっかりとり、昼食も普段より多めに。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/OTAxNjkwMjQ5NTg2/details' },
     { id:'japanese-notebooks-dec4', cat:'hw', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/4', title:'漢字ノート・スピーチノートの提出', dateLabel:'テスト返しの日', details:['漢字ノートとスピーチノートをテスト返しの日に回収。日付は連絡本文に明記なし。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyMjA4NzgzNjgy' },
