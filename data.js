@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-08",
-  updateTime: "07:00",
+  updateTime: "09:23",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,7 +861,8 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
-    { id:'loilo-term2-dec11', cat:'hw', subject:'学活・総合', thread:'ロイロ', poster:'ロイロノート', posted:'12/7', title:'2学期のまとめ🎄', date:'2026-12-11', dateLabel:'12/11(金) 15:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602005?tab=submissionBox', hasLink:true },
+    { id:'community-cleaning-dec8', cat:'no', subject:'学校', thread:'総務', poster:'生徒会総務', posted:'12/8', optional:true, title:'地域清掃ボランティア参加者募集', dateLabel:'希望者', details:['寺尾台自治会と連携した地域清掃への参加者を募集。日程はこの投稿に記載なし。'], url:'https://classroom.google.com/c/ODYxMzQ0NDY1OTgx/p/OTAyNjAxMzE3Njg4' },
+    { id:'loilo-term2-dec11', cat:'hw', subject:'学活・総合', thread:'ロイロ', poster:'ロイロノート', posted:'12/7', title:'2学期🎄個人のまとめ', date:'2026-12-11', dateLabel:'12/11(金) 15:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602005?tab=submissionBox', hasLink:true },
     { id:'health-news-dec7', cat:'no', subject:'保健', thread:'82回生', poster:'西田早苗', posted:'12/7', title:'保健だよりNo.5：健康手帳の確認', date:'2027-01-08', dateLabel:'始業式に提出', details:['健康手帳は終業式までに返却。連絡先や保健調査、健康診断結果などを確認し、必要な受診・測定を行う。','保護者の確認印を受け、始業式に担任へ提出。健康づくりプロジェクトや栄養についても掲載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzOTA4OTc0Mzg1/details' },
     { id:'english-irregular-term3-dec7', cat:'no', subject:'英語', thread:'英語', poster:'本木綾子', posted:'12/7', title:'3学期の不規則動詞活用テスト', dateLabel:'冬休みの学習', details:['新中問の最終ページにある不規則動詞の活用を冬休み中に覚える。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/m/OTAyMjIzMTA5NDc0/details' },
     { id:'finance-sorting-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'松本珠希', posted:'12/7', title:'経理部：回収品の仕分け', date:'2026-12-09', dateLabel:'12/9(水) 自治の会・担当係', details:['各クラスのインクカートリッジ・ベルマーク・コンタクトレンズケースを理科Aへ持参し、係ごとに仕分け。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNDQ0MzUzMTE2' },
