@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-09",
-  updateTime: "10:13",
+  updateTime: "17:08",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -68,7 +68,7 @@ window.CLASSROOM_DATA = {
         "ref": "japanese-notebooks-dec4"
       },
       {
-        "s": "体",
+        "s": "保健",
         "t": "石井",
         "r": "HR"
       },
@@ -861,6 +861,21 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'loilo-retest-proportion-dec9', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', posted:'12/8', title:'比例反比例の利用：再試者の事前課題', date:'2026-12-09', dateLabel:'12/9(水) 20:00・22点以下', details:['やり直し答案をロイロへ提出。再試対象者のみ。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
+    { id:'loilo-retest-geometry-dec9', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', posted:'12/8', title:'平面図形：再試者の事前課題', date:'2026-12-09', dateLabel:'12/9(水) 20:00・45点以下', details:['やり直し答案をロイロへ提出。再試対象者のみ。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
+    { id:'loilo-math-review-dec10', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', posted:'12/8', title:'冬休み前演習：全員ロイロ提出', date:'2026-12-10', dateLabel:'12/10(木) 20:00', details:['授業で実施。欠席者も提出。返却なし、答えが合うまで余白に解き直して提出。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
+    { id:'math-retest-dec10', cat:'no', subject:'数学', thread:'数学', poster:'森本奈央', posted:'12/8', title:'数学期末テスト：再試と休み明けテスト', date:'2026-12-10', dateLabel:'12/10(木)・再試対象者', details:['比例反比例22点以下：8:10から数メ（1〜3組）。平面図形45点以下：12:40から数メ。遅刻厳禁。','やり直し答案は12/9 20:00までにロイロ提出。不合格者は追加の再試あり。','全員の休み明けテストは1/12予定。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/p/ODk0MDY4MzE4NzA5' },
+    { id:'math-winter-homework-dec8', cat:'hw', subject:'数学', thread:'数学', poster:'森本奈央', posted:'12/8', title:'数学：冬休みの宿題 No.1〜10', dateLabel:'冬休み', details:['No.1〜8とNo.9〜10の問題・解答を配信。提出日は資料本文に記載なし。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/m/OTAxODQ3NzMxODM2/details' },
+    { id:'pe-health-dec9', cat:'no', subject:'体育', thread:'82回生', poster:'石井靖子', posted:'12/9', title:'今週の石井先生の体育は保健', date:'2026-12-11', dateLabel:'今週の授業', details:['iPadを持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNzg4ODAwODUx' },
+    { id:'council-hall-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'山本昂宏', posted:'12/9', title:'1年四部部長：代表委員会', date:'2026-12-09', dateLabel:'12/9(水) 15:35', details:['北ホールで開催。部長が難しい場合は副部長が参加。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyODA1MDg2Nzkw' },
+    { id:'garden-committee-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'阿佐美優子', posted:'12/9', title:'生活部園芸係：鉢植え回収', date:'2026-12-09', dateLabel:'12/9(水) 自治の会', details:['鉢植えと鉢皿を回収。鉢皿は洗ってから持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyODAyODY4MDE3' },
+    { id:'isa-briefing-dec16', cat:'no', subject:'学校', thread:'82回生', poster:'本木綾子', posted:'12/8', optional:true, title:'ISA春休み海外研修説明会', date:'2026-12-16', dateLabel:'12/16(水) 13:00〜14:00・希望者', details:['図書室前の生徒ラウンジ。保護者も参加可、予約不要・出入り自由。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODI2OTY2MjM0ODQw' },
+    { id:'cebu-study-2027', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'12/8', optional:true, title:'春休みセブ島語学研修（学外企画）', date:'2027-03-30', dateLabel:'3/23〜30・申込2/1まで', details:['2027年3/23〜30の8日間。対象は2026年度中1〜高2、申込は12/10〜2/1。','旅行代金345,000円、WEG申請費用・燃油サーチャージ等は別途。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODk0MDg5NzcxNTY2/details' },
+    { id:'mail-QC8FHoj7Im', cat:'no', subject:'行事', thread:'', poster:'保護者向けメール', posted:'12/8', mail:true, optional:true, title:'里山保全活動のお知らせ（再送）', date:'2027-01-17', dateLabel:'1/17(日)・申込12/20まで', details:['西生田キャンパスの里山保全活動。参加申込は12/20締切。終了後に焼き芋を用意。'], mailUrl:'https://object-storage.c3j1.conoha.io/v1/AUTH_adf35b4d7a594dd89ae73ed67cfc1169/jwu-j-net/QC8FHoYvib', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QC8FHoj7Im' },
+    { id:'english-winter-dec8', cat:'hw', subject:'英語', thread:'英語', poster:'本木綾子', posted:'12/8', title:'英語：冬休み宿題と休み明けテスト', date:'2027-01-08', dateLabel:'1/8(金) 始業式 8:40まで', details:['新中問11章・12章・補講①。動詞活用を覚える（3学期にテスト）。','休み明けテストは新中問の宿題範囲から、最初の英語の授業内に実施。学力推移調査もあり。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/p/OTAyNjM5NzYwMzk1', hasLink:true },
+    { id:'lost-property-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'西出春菜', posted:'12/9', title:'落とし物の展示・確認', date:'2026-12-18', dateLabel:'12/18(金) 朝まで', details:['生徒玄関に展示。貴重品は校務センターで確認。残ったものは終業式の大掃除で処分。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyODIzODcwNzYy' },
+    { id:'oc-key-dec9', cat:'no', subject:'英語', thread:'英語', poster:'Matthew Collins', posted:'12/9', title:'OCテストの解答を確認', dateLabel:'当面の間', details:['解答を確認し、質問があれば先生に尋ねる。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/p/OTAyODAwNTUxNDIz' },
+    { id:'library-committee-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'久保文香', posted:'12/8', title:'図書委員：自治の会の持ち物', date:'2026-12-09', dateLabel:'12/9(水) 自治の会', details:['生徒手帳とマニュアルを持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MDgzNjMwNTY4' },
     { id:'winter-volunteer-rehearsal-dec8', cat:'no', subject:'学校', thread:'82回生', poster:'菊池菜々世', posted:'12/8', title:'ウインターボランティア：打ち合わせ・リハーサル', date:'2026-12-08', dateLabel:'12/8(火) 15:30・参加者', details:['自治会室で打ち合わせとリハーサル。手紙を渡すため必ず参加。参加できない場合は昼休みにプリントを受け取る。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNjA3NzIxMjcw' },
     { id:'mail-QC89kpxDeg', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/8', mail:true, optional:true, title:'保護連2月研修会：親子の会話についての講演', date:'2027-02-02', dateLabel:'2/2(火) 14:00・申込12/21正午まで', details:['森吉弘先生による親子の会話をテーマにした講演会。2/2 14:00から私学会館4階講堂、入場無料。','希望者は学校が一括申込。保護者向けメール添付の学校申込フォームから12/21正午までに申し込む。'], mailUrl:'https://object-storage.c3j1.conoha.io/v1/AUTH_adf35b4d7a594dd89ae73ed67cfc1169/jwu-j-net/QC89koRLZc', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QC89kpxDeg' },
     { id:'community-cleaning-dec8', cat:'no', subject:'学校', thread:'総務', poster:'生徒会総務', posted:'12/8', optional:true, title:'地域清掃ボランティア参加者募集', dateLabel:'希望者', details:['寺尾台自治会と連携した地域清掃への参加者を募集。日程はこの投稿に記載なし。'], url:'https://classroom.google.com/c/ODYxMzQ0NDY1OTgx/p/OTAyNjAxMzE3Njg4' },
