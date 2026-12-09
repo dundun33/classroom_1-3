@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-09",
-  updateTime: "17:08",
+  updateTime: "23:20",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,8 +861,6 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
-    { id:'loilo-retest-proportion-dec9', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', posted:'12/8', title:'比例反比例の利用：再試者の事前課題', date:'2026-12-09', dateLabel:'12/9(水) 20:00・22点以下', details:['やり直し答案をロイロへ提出。再試対象者のみ。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
-    { id:'loilo-retest-geometry-dec9', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', posted:'12/8', title:'平面図形：再試者の事前課題', date:'2026-12-09', dateLabel:'12/9(水) 20:00・45点以下', details:['やり直し答案をロイロへ提出。再試対象者のみ。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
     { id:'loilo-math-review-dec10', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', posted:'12/8', title:'冬休み前演習：全員ロイロ提出', date:'2026-12-10', dateLabel:'12/10(木) 20:00', details:['授業で実施。欠席者も提出。返却なし、答えが合うまで余白に解き直して提出。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
     { id:'math-retest-dec10', cat:'no', subject:'数学', thread:'数学', poster:'森本奈央', posted:'12/8', title:'数学期末テスト：再試と休み明けテスト', date:'2026-12-10', dateLabel:'12/10(木)・再試対象者', details:['比例反比例22点以下：8:10から数メ（1〜3組）。平面図形45点以下：12:40から数メ。遅刻厳禁。','やり直し答案は12/9 20:00までにロイロ提出。不合格者は追加の再試あり。','全員の休み明けテストは1/12予定。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/p/ODk0MDY4MzE4NzA5' },
     { id:'math-winter-homework-dec8', cat:'hw', subject:'数学', thread:'数学', poster:'森本奈央', posted:'12/8', title:'数学：冬休みの宿題 No.1〜10', dateLabel:'冬休み', details:['No.1〜8とNo.9〜10の問題・解答を配信。提出日は資料本文に記載なし。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/m/OTAxODQ3NzMxODM2/details' },
