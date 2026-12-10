@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-10",
-  updateTime: "11:08",
+  updateTime: "13:04",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,8 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'kanji-makeup-dec11', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/10', title:'漢字豆テストの追テスト', date:'2026-12-11', dateLabel:'12/11(金) 終礼後すぐ・未受験者', details:['LL教室で追テスト。未受験者と該当回の表は終礼で発表。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MTk0NDE2MTIx' },
+    { id:'mail-QCA8NlyEA4', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/10', mail:true, title:'学園ニュースVol.295発行', dateLabel:'当面の間', details:['十月祭などの学園祭、一貫教育、附属中学校社会科研究クラブなどを紹介。読者アンケートも実施。'], mailUrl:'https://www3.jwu.ac.jp/fc/public/gakuen_news/295/', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QCA8NlyEA4' },
     { id:'loilo-science24-dec16', cat:'hw', subject:'理科', thread:'理科1分野', poster:'ロイロノート', posted:'12/10', title:'24 凸レンズによって見える像〈考察〉', date:'2026-12-16', dateLabel:'12/16(水) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601995?tab=submissionBox', hasLink:true },
     { id:'loilo-math-review-dec10', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', posted:'12/8', title:'冬休み前演習：全員ロイロ提出', date:'2026-12-10', dateLabel:'12/10(木) 20:00', details:['授業で実施。欠席者も提出。返却なし、答えが合うまで余白に解き直して提出。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
     { id:'math-retest-dec10', cat:'no', subject:'数学', thread:'数学', poster:'森本奈央', posted:'12/8', title:'数学期末テスト：再試と休み明けテスト', date:'2026-12-10', dateLabel:'12/10(木)・再試対象者', details:['比例反比例22点以下：8:10から数メ（1〜3組）。平面図形45点以下：12:40から数メ。遅刻厳禁。','やり直し答案は12/9 20:00までにロイロ提出。不合格者は追加の再試あり。','全員の休み明けテストは1/12予定。'], url:'https://classroom.google.com/c/ODQ5MzY4MjU2Mzg0/p/ODk0MDY4MzE4NzA5' },
