@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-10",
-  updateTime: "13:04",
+  updateTime: "15:01",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'book-battle-winter-dec10', cat:'hw', subject:'国語', thread:'82回生', poster:'西出春菜', posted:'12/10', title:'ビブリオバトル：おすすめ本の準備', date:'2027-01-08', dateLabel:'1/8(金) 始業式 8:50まで', details:['冬休みにおすすめ本を選び、表紙とお気に入り場面の写真を撮る。','始業式の朝8:50までにロイロへ提出。説明カードはロイロ資料箱。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNjE2NjM2MDY2' },
     { id:'kanji-makeup-dec11', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/10', title:'漢字豆テストの追テスト', date:'2026-12-11', dateLabel:'12/11(金) 終礼後すぐ・未受験者', details:['LL教室で追テスト。未受験者と該当回の表は終礼で発表。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MTk0NDE2MTIx' },
     { id:'mail-QCA8NlyEA4', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/10', mail:true, title:'学園ニュースVol.295発行', dateLabel:'当面の間', details:['十月祭などの学園祭、一貫教育、附属中学校社会科研究クラブなどを紹介。読者アンケートも実施。'], mailUrl:'https://www3.jwu.ac.jp/fc/public/gakuen_news/295/', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QCA8NlyEA4' },
     { id:'loilo-science24-dec16', cat:'hw', subject:'理科', thread:'理科1分野', poster:'ロイロノート', posted:'12/10', title:'24 凸レンズによって見える像〈考察〉', date:'2026-12-16', dateLabel:'12/16(水) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601995?tab=submissionBox', hasLink:true },
