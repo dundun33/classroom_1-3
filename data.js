@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-11",
-  updateTime: "09:40",
+  updateTime: "11:05",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'loilo-health-diversity-dec11', cat:'hw', subject:'保健体育', thread:'ロイロ', poster:'ロイロノート', posted:'12/11', title:'多様なる性ってなんだろう', date:'2026-12-11', dateLabel:'12/11(金) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602001?tab=submissionBox', hasLink:true },
     { id:'life-committee-dec11', cat:'no', subject:'学校', thread:'82回生', poster:'西出春菜', posted:'12/11', title:'生活部部長：Classroomの連絡確認', dateLabel:'各クラス生活部部長', details:['生活部のClassroomに掲載された2件のお知らせを確認。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzMDk3OTc0NDA3' },
     { id:'music-committee-dec11', cat:'no', subject:'音楽', thread:'82回生', poster:'阿佐美優子', posted:'12/11', title:'音楽会行事委員：プリント配布と説明', date:'2026-12-11', dateLabel:'12/11(金) 終礼', details:['音楽会についてのプリントを配布・説明。進行表と委員会資料を見ながらクラスに伝達。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MjAyMTQzNzQw' },
     { id:'book-battle-winter-dec10', cat:'hw', subject:'国語', thread:'82回生', poster:'西出春菜', posted:'12/10', title:'ビブリオバトル：おすすめ本の準備', date:'2027-01-08', dateLabel:'1/8(金) 始業式 8:50まで', details:['冬休みにおすすめ本を選び、表紙とお気に入り場面の写真を撮る。','始業式の朝8:50までにロイロへ提出。説明カードはロイロ資料箱。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNjE2NjM2MDY2' },
