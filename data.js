@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-11",
-  updateTime: "00:14",
+  updateTime: "09:35",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,8 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'life-committee-dec11', cat:'no', subject:'学校', thread:'82回生', poster:'西出春菜', posted:'12/11', title:'生活部部長：Classroomの連絡確認', dateLabel:'各クラス生活部部長', details:['生活部のClassroomに掲載された2件のお知らせを確認。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzMDk3OTc0NDA3' },
+    { id:'music-committee-dec11', cat:'no', subject:'音楽', thread:'82回生', poster:'阿佐美優子', posted:'12/11', title:'音楽会行事委員：プリント配布と説明', date:'2026-12-11', dateLabel:'12/11(金) 終礼', details:['音楽会についてのプリントを配布・説明。進行表と委員会資料を見ながらクラスに伝達。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MjAyMTQzNzQw' },
     { id:'book-battle-winter-dec10', cat:'hw', subject:'国語', thread:'82回生', poster:'西出春菜', posted:'12/10', title:'ビブリオバトル：おすすめ本の準備', date:'2027-01-08', dateLabel:'1/8(金) 始業式 8:50まで', details:['冬休みにおすすめ本を選び、表紙とお気に入り場面の写真を撮る。','始業式の朝8:50までにロイロへ提出。説明カードはロイロ資料箱。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNjE2NjM2MDY2' },
     { id:'kanji-makeup-dec11', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/10', title:'漢字豆テストの追テスト', date:'2026-12-11', dateLabel:'12/11(金) 終礼後すぐ・未受験者', details:['LL教室で追テスト。未受験者と該当回の表は終礼で発表。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MTk0NDE2MTIx' },
     { id:'mail-QCA8NlyEA4', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/10', mail:true, title:'学園ニュースVol.295発行', dateLabel:'当面の間', details:['十月祭などの学園祭、一貫教育、附属中学校社会科研究クラブなどを紹介。読者アンケートも実施。'], mailUrl:'https://www3.jwu.ac.jp/fc/public/gakuen_news/295/', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QCA8NlyEA4' },
