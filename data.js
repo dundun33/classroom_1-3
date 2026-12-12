@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-12",
-  updateTime: "13:04",
+  updateTime: "19:45",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,12 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'loilo-english-winter-11', cat:'hw', subject:'英語', thread:'英語', poster:'ロイロノート', title:'新中問11章 p.116〜125・スライド5枚', date:'2027-01-08', dateLabel:'1/8(金) 8:40 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602003?tab=submissionBox', hasLink:true },
+    { id:'loilo-english-winter-12', cat:'hw', subject:'英語', thread:'英語', poster:'ロイロノート', title:'新中問12章 p.126〜133・スライド4枚', date:'2027-01-08', dateLabel:'1/8(金) 8:40 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602003?tab=submissionBox', hasLink:true },
+    { id:'loilo-english-winter-extra1', cat:'hw', subject:'英語', thread:'英語', poster:'ロイロノート', title:'新中問補講① p.174〜179・スライド3枚', date:'2027-01-08', dateLabel:'1/8(金) 8:40 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602003?tab=submissionBox', hasLink:true },
+    { id:'term2-summary-dec13', cat:'hw', subject:'学校', thread:'1-3 HR', poster:'宮崎可奈子', posted:'12/12', title:'「2学期のまとめ」未提出者の提出', date:'2026-12-13', dateLabel:'12/13(日) 15:00まで', details:['未提出の場合はロイロノートで提出。紙で提出済みなら不要。','提出できない場合の学校への持参日は、原文の日付と曜日が一致しないため要確認。'], url:'https://classroom.google.com/c/ODY2NzQwMjIwMDQ3/p/OTAzMjUzMTE5Nzc2' },
+    { id:'term2-interview-dec12', cat:'no', subject:'学校', thread:'1-3 HR', poster:'宮崎可奈子', posted:'12/12', title:'2学期末生徒面接の日程変更', details:['面接日程を組み直し。申し出がなかった人も日付をまたいで変更されている場合あり。','都合が悪い場合はClassroomのコメントまたはロイロのカードで連絡。'], url:'https://classroom.google.com/c/ODY2NzQwMjIwMDQ3/p/OTAzMjUzMTE5Nzc2' },
+    { id:'mail-QCCGZ69uLD', cat:'hw', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/12', mail:true, title:'期末テスト成績のお知らせ：保護者欄の記入と提出', dateLabel:'生徒面接の日に提出', details:['配布されたお知らせの保護者記入欄に、話し合ったことや学習のアドバイスなどを記入し、生徒面接の日に提出。'], mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QCCGZ69uLD' },
     { id:'science2-retest-dec16', cat:'no', subject:'理科', thread:'82回生', poster:'大越佳子', posted:'12/11', title:'理科2分野：再試・補習', date:'2026-12-16', dateLabel:'12/16(水) 15:00〜16:00・16点以下', details:['理科Bで実施。筆記用具、テスト範囲のプリント・ノート、理科便覧を持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MjAwMzk1NjA0' },
     { id:'kanji-apply-dec14', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/11', optional:true, title:'漢検申込期限の延長', date:'2026-12-14', dateLabel:'12/14(月) 23:59まで・希望者', details:['中断後に申込受付が再開。12/14から15日に日付が変わるまでに申込手続きを完了。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzMTA5MzAyMTA3' },
     { id:'farewell-committee-dec18', cat:'no', subject:'学校', thread:'82回生', poster:'菊池菜々世', posted:'12/11', title:'送別会行事委員の会', date:'2026-12-18', dateLabel:'12/18(金) 終礼清掃後', details:['終業式後、荷物とiPadを持って303に集合。昼食は不要。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MjAxMzYzNzMw' },
