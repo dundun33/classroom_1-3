@@ -7,8 +7,8 @@
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
-  updateISO: "2026-12-11",
-  updateTime: "13:03",
+  updateISO: "2026-12-12",
+  updateTime: "09:46",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -865,7 +865,6 @@ window.CLASSROOM_DATA = {
     { id:'kanji-apply-dec14', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/11', optional:true, title:'漢検申込期限の延長', date:'2026-12-14', dateLabel:'12/14(月) 23:59まで・希望者', details:['中断後に申込受付が再開。12/14から15日に日付が変わるまでに申込手続きを完了。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzMTA5MzAyMTA3' },
     { id:'farewell-committee-dec18', cat:'no', subject:'学校', thread:'82回生', poster:'菊池菜々世', posted:'12/11', title:'送別会行事委員の会', date:'2026-12-18', dateLabel:'12/18(金) 終礼清掃後', details:['終業式後、荷物とiPadを持って303に集合。昼食は不要。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MjAxMzYzNzMw' },
     { id:'loilo-winter-math1-4', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', posted:'12/11', title:'冬休みの宿題No.1〜4', date:'2026-12-15', dateLabel:'12/15(火) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
-    { id:'loilo-health-diversity-dec11', cat:'hw', subject:'保健体育', thread:'ロイロ', poster:'ロイロノート', posted:'12/11', title:'多様なる性ってなんだろう', date:'2026-12-11', dateLabel:'12/11(金) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602001?tab=submissionBox', hasLink:true },
     { id:'life-committee-dec11', cat:'no', subject:'学校', thread:'82回生', poster:'西出春菜', posted:'12/11', title:'生活部部長：Classroomの連絡確認', dateLabel:'各クラス生活部部長', details:['生活部のClassroomに掲載された2件のお知らせを確認。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzMDk3OTc0NDA3' },
     { id:'music-committee-dec11', cat:'no', subject:'音楽', thread:'82回生', poster:'阿佐美優子', posted:'12/11', title:'音楽会行事委員：プリント配布と説明', date:'2026-12-11', dateLabel:'12/11(金) 終礼', details:['音楽会についてのプリントを配布・説明。進行表と委員会資料を見ながらクラスに伝達。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MjAyMTQzNzQw' },
     { id:'book-battle-winter-dec10', cat:'hw', subject:'国語', thread:'82回生', poster:'西出春菜', posted:'12/10', title:'ビブリオバトル：おすすめ本の準備', date:'2027-01-08', dateLabel:'1/8(金) 始業式 8:50まで', details:['冬休みにおすすめ本を選び、表紙とお気に入り場面の写真を撮る。','始業式の朝8:50までにロイロへ提出。説明カードはロイロ資料箱。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNjE2NjM2MDY2' },
@@ -887,7 +886,6 @@ window.CLASSROOM_DATA = {
     { id:'winter-volunteer-rehearsal-dec8', cat:'no', subject:'学校', thread:'82回生', poster:'菊池菜々世', posted:'12/8', title:'ウインターボランティア：打ち合わせ・リハーサル', date:'2026-12-08', dateLabel:'12/8(火) 15:30・参加者', details:['自治会室で打ち合わせとリハーサル。手紙を渡すため必ず参加。参加できない場合は昼休みにプリントを受け取る。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNjA3NzIxMjcw' },
     { id:'mail-QC89kpxDeg', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/8', mail:true, optional:true, title:'保護連2月研修会：親子の会話についての講演', date:'2027-02-02', dateLabel:'2/2(火) 14:00・申込12/21正午まで', details:['森吉弘先生による親子の会話をテーマにした講演会。2/2 14:00から私学会館4階講堂、入場無料。','希望者は学校が一括申込。保護者向けメール添付の学校申込フォームから12/21正午までに申し込む。'], mailUrl:'https://object-storage.c3j1.conoha.io/v1/AUTH_adf35b4d7a594dd89ae73ed67cfc1169/jwu-j-net/QC89koRLZc', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QC89kpxDeg' },
     { id:'community-cleaning-dec8', cat:'no', subject:'学校', thread:'総務', poster:'生徒会総務', posted:'12/8', optional:true, title:'地域清掃ボランティア参加者募集', dateLabel:'希望者', details:['寺尾台自治会と連携した地域清掃への参加者を募集。日程はこの投稿に記載なし。'], url:'https://classroom.google.com/c/ODYxMzQ0NDY1OTgx/p/OTAyNjAxMzE3Njg4' },
-    { id:'loilo-term2-dec11', cat:'hw', subject:'学活・総合', thread:'ロイロ', poster:'ロイロノート', posted:'12/7', title:'2学期🎄個人のまとめ', date:'2026-12-11', dateLabel:'12/11(金) 15:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602005?tab=submissionBox', hasLink:true },
     { id:'health-news-dec7', cat:'no', subject:'保健', thread:'82回生', poster:'西田早苗', posted:'12/7', title:'保健だよりNo.5：健康手帳の確認', date:'2027-01-08', dateLabel:'始業式に提出', details:['健康手帳は終業式までに返却。連絡先や保健調査、健康診断結果などを確認し、必要な受診・測定を行う。','保護者の確認印を受け、始業式に担任へ提出。健康づくりプロジェクトや栄養についても掲載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzOTA4OTc0Mzg1/details' },
     { id:'english-irregular-term3-dec7', cat:'no', subject:'英語', thread:'英語', poster:'本木綾子', posted:'12/7', title:'3学期の不規則動詞活用テスト', dateLabel:'冬休みの学習', details:['新中問の最終ページにある不規則動詞の活用を冬休み中に覚える。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/m/OTAyMjIzMTA5NDc0/details' },
     { id:'finance-sorting-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'松本珠希', posted:'12/7', title:'経理部：回収品の仕分け', date:'2026-12-09', dateLabel:'12/9(水) 自治の会・担当係', details:['各クラスのインクカートリッジ・ベルマーク・コンタクトレンズケースを理科Aへ持参し、係ごとに仕分け。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNDQ0MzUzMTE2' },
