@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-14",
-  updateTime: "12:59",
+  updateTime: "15:04",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'korea-exchange-dec17', cat:'no', subject:'学校', thread:'82回生', poster:'本木綾子', posted:'12/14', optional:true, title:'韓国・慶熙女子中学校とのオンライン交流会', date:'2026-12-17', dateLabel:'12/17(木) 14:00〜・希望者', details:['学年不問、募集約10名。クリスマスやお正月、文化や日常生活などについて交流。','自宅から参加可能。校内で参加する場合は理科室を利用。','<a href="https://forms.gle/tx4RQUnPSro5E4mg7" target="_blank" rel="noopener">参加フォーム ↗</a>'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzMzI5NDkyNTky' },
     { id:'loilo-english-winter-11', cat:'hw', subject:'英語', thread:'英語', poster:'ロイロノート', title:'新中問11章 p.116〜125・スライド5枚', date:'2027-01-08', dateLabel:'1/8(金) 8:40 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602003?tab=submissionBox', hasLink:true },
     { id:'loilo-english-winter-12', cat:'hw', subject:'英語', thread:'英語', poster:'ロイロノート', title:'新中問12章 p.126〜133・スライド4枚', date:'2027-01-08', dateLabel:'1/8(金) 8:40 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602003?tab=submissionBox', hasLink:true },
     { id:'loilo-english-winter-extra1', cat:'hw', subject:'英語', thread:'英語', poster:'ロイロノート', title:'新中問補講① p.174〜179・スライド3枚', date:'2027-01-08', dateLabel:'1/8(金) 8:40 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13602003?tab=submissionBox', hasLink:true },
