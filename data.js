@@ -7,8 +7,8 @@
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
-  updateISO: "2026-12-15",
-  updateTime: "15:04",
+  updateISO: "2026-12-16",
+  updateTime: "10:10",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,9 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'study-commons-winter-jan2027', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'12/16', optional:true, title:'冬休み Study Commons 学力推移調査対策', date:'2027-01-08', dateLabel:'1/6(水)・7(木)・8(金)・希望者', details:['開室は1/6・7が9:00〜15:00、1/8が12:30〜15:30。通常の自習室も利用可。利用日時は事前に保護者へ伝える。','中1数学の模擬テストは1/6・7の9:15〜10:35、1/8は13:00〜14:20。3日間同じ問題、各回定員30名、申込は各回前日まで。場所は4階オープンスペース、筆記用具持参。','英語・国語の対策プリント配布やメンターへの質問対応あり。申込QRコードなど詳細は添付資料を確認。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/OTAzNjM1MDE0MzUw/details', hasLink:true },
+    { id:'term2-interview-final-dec15', cat:'no', subject:'学校', thread:'1-3 HR', poster:'宮崎可奈子', posted:'12/15', title:'2学期末の生徒面接・最終確認', details:['先日配信した面接日時を確認し、成績のお知らせのコメント、音楽会の感想、紙で出していない人は2学期のまとめを用意。','図書室・控室（401教室）を利用可。該当する再試・補習の日時と持ち物を確認。'], url:'https://classroom.google.com/c/ODY2NzQwMjIwMDQ3/p/ODk0MzI5MzU2MTYy' },
+    { id:'pool-makeup-dec17', cat:'no', subject:'保健体育', thread:'1-3 HR', poster:'宮崎可奈子', posted:'12/15', title:'プール補習の最終機会', date:'2026-12-17', dateLabel:'12/17(木)・未参加者', details:['まだプールの補習に参加していない人の最終機会。時間・持ち物は学校の案内を確認。'], url:'https://classroom.google.com/c/ODY2NzQwMjIwMDQ3/p/ODk0MzI5MzU2MTYy' },
     { id:'winter-club-schedule-2026', cat:'no', subject:'部活', thread:'82回生', poster:'斉当かおり', posted:'12/15', title:'年末年始 クラブ活動日程表', date:'2027-01-08', dateLabel:'12/19〜1/8', details:['各クラブの活動日・時間・場所は添付PDFを確認。バスケの掲載日程は既存の予定表と一致。','PDFには1/6 9:00〜12:00、301教室で生活部部長会の記載あり。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/OTAzNTAyMDQ0NDk2/details', hasLink:true },
     { id:'life-heads-meeting-jan6', cat:'no', subject:'学校', thread:'82回生', poster:'斉当かおり', posted:'12/15', title:'生活部部長会', date:'2027-01-06', dateLabel:'1/6(水) 9:00〜12:00', details:['301教室。年末年始クラブ活動日程表に記載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/OTAzNTAyMDQ0NDk2/details', hasLink:true },
     { id:'korea-exchange-dec17', cat:'no', subject:'学校', thread:'82回生', poster:'本木綾子', posted:'12/14', optional:true, title:'韓国・慶熙女子中学校とのオンライン交流会', date:'2026-12-17', dateLabel:'12/17(木) 14:00〜・希望者', details:['学年不問、募集約10名。クリスマスやお正月、文化や日常生活などについて交流。','自宅から参加可能。校内で参加する場合は理科室を利用。','<a href="https://forms.gle/tx4RQUnPSro5E4mg7" target="_blank" rel="noopener">参加フォーム ↗</a>'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzMzI5NDkyNTky' },
@@ -873,7 +876,6 @@ window.CLASSROOM_DATA = {
     { id:'science2-retest-dec16', cat:'no', subject:'理科', thread:'82回生', poster:'大越佳子', posted:'12/11', title:'理科2分野：再試・補習', date:'2026-12-16', dateLabel:'12/16(水) 15:00〜16:00・16点以下', details:['理科Bで実施。筆記用具、テスト範囲のプリント・ノート、理科便覧を持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MjAwMzk1NjA0' },
     { id:'kanji-apply-dec14', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/11', optional:true, title:'漢検申込期限の延長', date:'2026-12-14', dateLabel:'12/14(月) 23:59まで・希望者', details:['中断後に申込受付が再開。12/14から15日に日付が変わるまでに申込手続きを完了。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzMTA5MzAyMTA3' },
     { id:'farewell-committee-dec18', cat:'no', subject:'学校', thread:'82回生', poster:'菊池菜々世', posted:'12/11', title:'送別会行事委員の会', date:'2026-12-18', dateLabel:'12/18(金) 終礼清掃後', details:['終業式後、荷物とiPadを持って303に集合。昼食は不要。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MjAxMzYzNzMw' },
-    { id:'loilo-winter-math1-4', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', posted:'12/11', title:'冬休みの宿題No.1〜4', date:'2026-12-15', dateLabel:'12/15(火) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
     { id:'life-committee-dec11', cat:'no', subject:'学校', thread:'82回生', poster:'西出春菜', posted:'12/11', title:'生活部部長：Classroomの連絡確認', dateLabel:'各クラス生活部部長', details:['生活部のClassroomに掲載された2件のお知らせを確認。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzMDk3OTc0NDA3' },
     { id:'music-committee-dec11', cat:'no', subject:'音楽', thread:'82回生', poster:'阿佐美優子', posted:'12/11', title:'音楽会行事委員：プリント配布と説明', date:'2026-12-11', dateLabel:'12/11(金) 終礼', details:['音楽会についてのプリントを配布・説明。進行表と委員会資料を見ながらクラスに伝達。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MjAyMTQzNzQw' },
     { id:'book-battle-winter-dec10', cat:'hw', subject:'国語', thread:'82回生', poster:'西出春菜', posted:'12/10', title:'ビブリオバトル：おすすめ本の準備', date:'2027-01-08', dateLabel:'1/8(金) 始業式 8:50まで', details:['冬休みにおすすめ本を選び、表紙とお気に入り場面の写真を撮る。','始業式の朝8:50までにロイロへ提出。説明カードはロイロ資料箱。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNjE2NjM2MDY2' },
