@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-18",
-  updateTime: "09:05",
+  updateTime: "11:02",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'eiken-online-account-dec18', cat:'no', subject:'英語', thread:'82回生', poster:'斉当かおり', posted:'12/18', optional:true, title:'英検対策オンライン英会話：受講開始', date:'2026-12-18', dateLabel:'12/18(金)から予約・受講可', details:['申込・入金済みでアカウントカードが届いていない場合は、本日中に担任または英語科へ申し出る。','授業用とは異なる今回配布のアカウントを使用。ログイン情報は公開せず、入力間違いに注意。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/OTAzODc5NDYyODI0/details', hasLink:true },
     { id:'library-dec18', cat:'no', subject:'学校', thread:'82回生', poster:'久保文香', posted:'12/18', title:'図書室：冬休み前の貸出', date:'2026-12-18', dateLabel:'12/18(金) 最終下校の10分前まで', details:['冬休み中は閉室。必要な本は今日借りる。担任が紹介した本の展示も今日まで。','本を借りた人にはクリスマス限定しおりを1枚配布。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0NDEzODUzMTI5' },
     { id:'botchan-distribution-dec18', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/18', title:'終礼当番：「坊っちゃん」の配布', date:'2026-12-18', dateLabel:'12/18(金) 終礼', details:['終礼当番は国語研究室前から本を持って行き、配布する。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzODc1NzQ4NTk1' },
     { id:'koubo-winter-2026', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'12/16', optional:true, title:'冬休みに挑戦できるコンテスト紹介', dateLabel:'冬休み・希望者', details:['公募ガイドの冬休み特別号で、各種コンテストの情報を紹介。応募条件や締切は各募集要項を確認。','<a href="https://koubo.jp/lp/student-2026winter" target="_blank" rel="noopener">冬休み特別号 ↗</a>'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODk0MzU5NTM5MzI5/details', hasLink:true },
