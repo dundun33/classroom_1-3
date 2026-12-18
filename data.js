@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-18",
-  updateTime: "11:02",
+  updateTime: "13:03",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,9 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'lecture-reflection-jan8', cat:'hw', subject:'学校', thread:'82回生', poster:'山本昂宏', posted:'12/18', title:'講演会の感想用紙', date:'2027-01-08', dateLabel:'1/8(金) 始業式に回収', details:['感想は忘れないうちに早めに書く。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzODc2NzUyODQ0' },
+    { id:'health-handbook-jan8-dec18', cat:'hw', subject:'保健', thread:'82回生', poster:'西田早苗', posted:'12/18', title:'健康手帳の記入・提出', date:'2027-01-08', dateLabel:'1/8(金) 始業式に提出', details:['配布された健康手帳について必要事項を記入・捺印し、担任に提出。詳細は学校の案内を確認。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzNzc5NjgzNzYw' },
+    { id:'mail-study-winter-dec18', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/18', mail:true, optional:true, title:'スタディコモンズ冬の学習イベント（保護者向け）', date:'2027-01-08', dateLabel:'冬休み・希望者', details:['学力推移調査の対策イベントと通常の自習室を開室。利用する日時を事前に保護者へ伝えてから登校する。','日時や申込方法はClassroomの冬休みイベント案内を参照。'] },
     { id:'eiken-online-account-dec18', cat:'no', subject:'英語', thread:'82回生', poster:'斉当かおり', posted:'12/18', optional:true, title:'英検対策オンライン英会話：受講開始', date:'2026-12-18', dateLabel:'12/18(金)から予約・受講可', details:['申込・入金済みでアカウントカードが届いていない場合は、本日中に担任または英語科へ申し出る。','授業用とは異なる今回配布のアカウントを使用。ログイン情報は公開せず、入力間違いに注意。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/OTAzODc5NDYyODI0/details', hasLink:true },
     { id:'library-dec18', cat:'no', subject:'学校', thread:'82回生', poster:'久保文香', posted:'12/18', title:'図書室：冬休み前の貸出', date:'2026-12-18', dateLabel:'12/18(金) 最終下校の10分前まで', details:['冬休み中は閉室。必要な本は今日借りる。担任が紹介した本の展示も今日まで。','本を借りた人にはクリスマス限定しおりを1枚配布。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0NDEzODUzMTI5' },
     { id:'botchan-distribution-dec18', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/18', title:'終礼当番：「坊っちゃん」の配布', date:'2026-12-18', dateLabel:'12/18(金) 終礼', details:['終礼当番は国語研究室前から本を持って行き、配布する。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzODc1NzQ4NTk1' },
@@ -899,7 +902,7 @@ window.CLASSROOM_DATA = {
     { id:'library-committee-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'久保文香', posted:'12/8', title:'図書委員：自治の会の持ち物', date:'2026-12-09', dateLabel:'12/9(水) 自治の会', details:['生徒手帳とマニュアルを持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MDgzNjMwNTY4' },
     { id:'winter-volunteer-rehearsal-dec8', cat:'no', subject:'学校', thread:'82回生', poster:'菊池菜々世', posted:'12/8', title:'ウインターボランティア：打ち合わせ・リハーサル', date:'2026-12-08', dateLabel:'12/8(火) 15:30・参加者', details:['自治会室で打ち合わせとリハーサル。手紙を渡すため必ず参加。参加できない場合は昼休みにプリントを受け取る。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNjA3NzIxMjcw' },
     { id:'mail-QC89kpxDeg', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/8', mail:true, optional:true, title:'保護連2月研修会：親子の会話についての講演', date:'2027-02-02', dateLabel:'2/2(火) 14:00・申込12/21正午まで', details:['森吉弘先生による親子の会話をテーマにした講演会。2/2 14:00から私学会館4階講堂、入場無料。','希望者は学校が一括申込。保護者向けメール添付の学校申込フォームから12/21正午までに申し込む。'], mailUrl:'https://object-storage.c3j1.conoha.io/v1/AUTH_adf35b4d7a594dd89ae73ed67cfc1169/jwu-j-net/QC89koRLZc', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QC89kpxDeg' },
-    { id:'community-cleaning-dec8', cat:'no', subject:'学校', thread:'総務', poster:'生徒会総務', posted:'12/8', optional:true, title:'地域清掃ボランティア参加者募集', dateLabel:'希望者', details:['寺尾台自治会と連携した地域清掃への参加者を募集。日程はこの投稿に記載なし。'], url:'https://classroom.google.com/c/ODYxMzQ0NDY1OTgx/p/OTAyNjAxMzE3Njg4' },
+    { id:'community-cleaning-dec8', cat:'no', subject:'学校', thread:'82回生', poster:'山本昂宏', posted:'12/18', optional:true, title:'寺尾台地域清掃ボランティア', date:'2026-12-20', dateLabel:'12/20(日)・参加者', details:['天候により実施可否を12/19(土)18時前に連絡予定。参加者はClassroomやロイロを確認。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzODc2NzUyODQ0' },
     { id:'health-news-dec7', cat:'no', subject:'保健', thread:'82回生', poster:'西田早苗', posted:'12/7', title:'保健だよりNo.5：健康手帳の確認', date:'2027-01-08', dateLabel:'始業式に提出', details:['健康手帳は終業式までに返却。連絡先や保健調査、健康診断結果などを確認し、必要な受診・測定を行う。','保護者の確認印を受け、始業式に担任へ提出。健康づくりプロジェクトや栄養についても掲載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODkzOTA4OTc0Mzg1/details' },
     { id:'english-irregular-term3-dec7', cat:'no', subject:'英語', thread:'英語', poster:'本木綾子', posted:'12/7', title:'3学期の不規則動詞活用テスト', dateLabel:'冬休みの学習', details:['新中問の最終ページにある不規則動詞の活用を冬休み中に覚える。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/m/OTAyMjIzMTA5NDc0/details' },
     { id:'finance-sorting-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'松本珠希', posted:'12/7', title:'経理部：回収品の仕分け', date:'2026-12-09', dateLabel:'12/9(水) 自治の会・担当係', details:['各クラスのインクカートリッジ・ベルマーク・コンタクトレンズケースを理科Aへ持参し、係ごとに仕分け。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNDQ0MzUzMTE2' },
