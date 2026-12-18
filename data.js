@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-18",
-  updateTime: "08:37",
+  updateTime: "09:00",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -747,11 +747,11 @@ window.CLASSROOM_DATA = {
     },
     "2026-12-18": {
       "kind": "school",
-      "title": "終業式",
-      "time": "",
-      "place": "",
-      "detail": "",
-      "source": "11〜12月予定表（10/30配信）"
+      "title": "終業式・講演会",
+      "time": "講演会 9:30〜11:00",
+      "place": "大ホール",
+      "detail": "生徒の最終下校は12:30予定。",
+      "source": "保護者向けメール（12/17配信）"
     },
     "2026-12-19": {
       "kind": "morning",
@@ -935,7 +935,7 @@ window.CLASSROOM_DATA = {
     { id:'geography-asia21-23-nov27', cat:'hw', subject:'地理', thread:'地理', poster:'宮崎可奈子', posted:'11/27', title:'アジア州No.22：未提出者はロイロ提出', dateLabel:'週末の前半・未提出者', details:['No.22「自然環境」の未提出者は週末の前半にロイロへ提出。No.21〜23のプリントとおさらい問題も配信。'], url:'https://classroom.google.com/c/ODY1MzU4MzYwMzcx/m/ODkzODA5NTU2NTU5/details' },
     { id:'home-economics-nov27', cat:'no', subject:'家庭科', thread:'82回生', poster:'菊池菜々世', posted:'11/27', title:'家庭科：裁縫道具と自由課題', dateLabel:'当面の間', details:['裁縫道具と刺しゅうキットは冬休みまで使わないため持ち帰り可。自由課題のレポート用紙は被服室BのクラスBOX上。','被服室Bで風呂敷と余り布の落とし物。心当たりのある人はクラスBOX上を確認。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODgzNjgyNzE5Njg1' },
     { id:'supporters-dec5-nov27', cat:'no', subject:'学校', thread:'82回生', poster:'馬場友紀', posted:'11/27', optional:true, title:'12/5入試体験会サポーター募集', date:'2026-11-27', dateLabel:'11/27(金) 17:00締切・希望者', details:['受付・教室や控室・相談コーナーを担当。集合は早い係で12:00頃、解散は遅い係で16:30頃の予定。申込者には後日説明会。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODkzODA3ODgxMDU0' },
-    { id:'mail-QBQFYL6q0P', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'11/27', mail:true, optional:true, title:'生徒会総務主催講演会へのお誘い', date:'2026-12-18', dateLabel:'12/18(金) 9:30〜11:00', details:['終業式後、大ホールで竹内將人氏による講演会。保護者も参加可能。','9:30開始、9:35講演・質疑応答、10:50終わりの言葉。保護者は保護者証を持参し、ホワイエから直接入場。'], mailUrl:'https://object-storage.c3j1.conoha.io/v1/AUTH_adf35b4d7a594dd89ae73ed67cfc1169/jwu-j-net/QBQFYLHgqt', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QBQFYL6q0P' },
+    { id:'mail-QBQFYL6q0P', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'11/27', mail:true, optional:true, title:'生徒会総務主催講演会へのお誘い', date:'2026-12-18', dateLabel:'12/18(金) 9:30〜11:00', details:['終業式後、大ホールで竹内將人氏による講演会。保護者も参加可能。','9:30開始、9:35講演・質疑応答、10:50終わりの言葉。保護者は保護者証を持参し、ホワイエから直接入場。12/17の再送によると、生徒の最終下校は12:30予定。'], mailUrl:'https://object-storage.c3j1.conoha.io/v1/AUTH_adf35b4d7a594dd89ae73ed67cfc1169/jwu-j-net/QBQFYLHgqt', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QBQFYL6q0P' },
     { id:'science1-answer-correction-nov27', cat:'no', subject:'理科1分野', thread:'82回生', poster:'松本珠希', posted:'11/27', title:'理科1：No.11模範解答を訂正', dateLabel:'期末テスト準備', details:['資料箱のNo.11模範解答でアンモニアを発生させる薬品の誤りを修正。授業で板書したNo.18〜22も資料箱に掲載。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxMzI1MzA2MzQy' },
     { id:'math-plane-deadline-nov27', cat:'hw', subject:'数学', thread:'82回生', poster:'森本奈央', posted:'11/27', title:'平面図形（1）の合格締切', date:'2026-11-27', dateLabel:'11/27(金) 終礼・清掃後', details:['未合格者は402に来て取り組み、直接見せる。昨日締切の抜粋No.6・7を未提出の人も402へ。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxMzM5NDgwMDM2' },
     { id:'japanese-suzuki-final-nov27', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'11/27', title:'国語（鈴木）期末テスト範囲', date:'2026-12-01', dateLabel:'12/1(火) 期末テスト', details:['銀河鉄道の夜は「六、銀河ステーション」から最後まで。「言葉」をもつ鳥、シジュウカラは授業・プリントを復習。','百人一首19〜24、漢字ステップ19〜力だめし4（p.92〜118）。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAxMzI0NDY4NTQz' },
