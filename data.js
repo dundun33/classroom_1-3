@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-18",
-  updateTime: "17:02",
+  updateTime: "21:01",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,6 +861,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'loilo-winter-math5-10-dec30', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', title:'冬休みの宿題No.5〜10', date:'2026-12-30', dateLabel:'12/30(水) 20:00 提出', details:['ロイロ提出箱で募集中。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
     { id:'lecture-reflection-jan8', cat:'hw', subject:'学校', thread:'82回生', poster:'山本昂宏', posted:'12/18', title:'講演会の感想用紙', date:'2027-01-08', dateLabel:'1/8(金) 始業式に回収', details:['感想は忘れないうちに早めに書く。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzODc2NzUyODQ0' },
     { id:'health-handbook-jan8-dec18', cat:'hw', subject:'保健', thread:'82回生', poster:'西田早苗', posted:'12/18', title:'健康手帳の記入・提出', date:'2027-01-08', dateLabel:'1/8(金) 始業式に提出', details:['配布された健康手帳について必要事項を確認・記入・捺印し、担任に提出。始業式に提出できない場合は保健室へ直接提出。','3学期の身体測定は集団ではなく個別に実施。昼休みや放課後などに保健室前で測定し、記録用紙を保健室へ提出。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzNzc5NjgzNzYw' },
     { id:'mail-study-winter-dec18', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/18', mail:true, optional:true, title:'スタディコモンズ冬の学習イベント（保護者向け）', date:'2027-01-08', dateLabel:'冬休み・希望者', details:['学力推移調査の対策イベントと通常の自習室を開室。利用する日時を事前に保護者へ伝えてから登校する。','日時や申込方法はClassroomの冬休みイベント案内を参照。'] },
