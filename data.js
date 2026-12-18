@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-18",
-  updateTime: "09:00",
+  updateTime: "09:05",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -861,7 +861,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
-    { id:'library-dec18', cat:'no', subject:'学校', thread:'82回生', poster:'久保文香', posted:'12/18', title:'図書室：冬休み前の貸出', date:'2026-12-18', dateLabel:'12/18(金) 12:20まで', details:['冬休み中は閉室。必要な本は今日借りる。担任が紹介した本の展示も今日まで。','本を借りた人にはクリスマス限定しおりを1枚配布。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0NDEzODUzMTI5' },
+    { id:'library-dec18', cat:'no', subject:'学校', thread:'82回生', poster:'久保文香', posted:'12/18', title:'図書室：冬休み前の貸出', date:'2026-12-18', dateLabel:'12/18(金) 最終下校の10分前まで', details:['冬休み中は閉室。必要な本は今日借りる。担任が紹介した本の展示も今日まで。','本を借りた人にはクリスマス限定しおりを1枚配布。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0NDEzODUzMTI5' },
     { id:'botchan-distribution-dec18', cat:'no', subject:'国語', thread:'82回生', poster:'鈴木秀一', posted:'12/18', title:'終礼当番：「坊っちゃん」の配布', date:'2026-12-18', dateLabel:'12/18(金) 終礼', details:['終礼当番は国語研究室前から本を持って行き、配布する。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAzODc1NzQ4NTk1' },
     { id:'koubo-winter-2026', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'12/16', optional:true, title:'冬休みに挑戦できるコンテスト紹介', dateLabel:'冬休み・希望者', details:['公募ガイドの冬休み特別号で、各種コンテストの情報を紹介。応募条件や締切は各募集要項を確認。','<a href="https://koubo.jp/lp/student-2026winter" target="_blank" rel="noopener">冬休み特別号 ↗</a>'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/ODk0MzU5NTM5MzI5/details', hasLink:true },
     { id:'study-commons-winter-jan2027', cat:'no', subject:'学校', thread:'82回生', poster:'國澤恒久', posted:'12/16', optional:true, title:'冬休み Study Commons 学力推移調査対策', date:'2027-01-08', dateLabel:'1/6(水)・7(木)・8(金)・希望者', details:['開室は1/6・7が9:00〜15:00、1/8が12:30〜15:30。通常の自習室も利用可。利用日時は事前に保護者へ伝える。','中1数学の模擬テストは1/6・7の9:15〜10:35、1/8は13:00〜14:20。3日間同じ問題、各回定員30名、申込は各回前日まで。場所は4階オープンスペース、筆記用具持参。','英語・国語の対策プリント配布やメンターへの質問対応あり。申込QRコードなど詳細は添付資料を確認。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/m/OTAzNjM1MDE0MzUw/details', hasLink:true },
