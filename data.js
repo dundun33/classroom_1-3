@@ -7,8 +7,8 @@
 window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
-  updateISO: "2026-12-24",
-  updateTime: "17:18",
+  updateISO: "2026-12-28",
+  updateTime: "15:30",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -804,10 +804,10 @@ window.CLASSROOM_DATA = {
     "2026-12-28": {
       "kind": "practice",
       "title": "終日練習",
-      "time": "8:30〜16:00",
+      "time": "9:30〜16:00",
       "place": "第3体育館全面",
-      "detail": "午前はバレー部と合同、午後はバスケ部のみ。",
-      "source": "12〜1月予定表（12/3配信）"
+      "detail": "正門は9:00以降に開くため、9:30開始に変更。午前はバレー部と合同、午後はバスケ部のみ。",
+      "source": "バスケ連絡（12/25配信）"
     },
     "2026-12-29": {
       "kind": "practice",
@@ -861,6 +861,7 @@ window.CLASSROOM_DATA = {
   }
 },
   items: [
+    { id:'basket-dec28-change', cat:'no', subject:'部活', thread:'バスケ', poster:'山本昂宏', posted:'12/25', title:'12/28バスケ練習開始時刻の変更', date:'2026-12-28', dateLabel:'12/28(月) 9:30開始', details:['正門が9:00まで開かないため、開始を9:30に変更。爪を切って参加。'], url:'https://classroom.google.com/c/MzI3NTczNzQyMTQy/p/ODk0NDk3MDI3MzU3' },
     { id:'affiliated-schools-site-dec21', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/21', mail:true, title:'附属校園サイトのリニューアル', details:['附属校園サイトをリニューアルし、新たに公開。学校生活や教育活動、各種お知らせを掲載。','<a href="https://edu.jwu.ac.jp/ijas/" target="_blank" rel="noopener">日本女子大学 附属校園サイト ↗</a>'] },
     { id:'snow-travel-dec21', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/20', mail:true, title:'降雪時の登校に注意', date:'2026-12-21', dateLabel:'12/21(月) 朝', details:['積雪による交通機関の乱れや足元の凍結・滑りに注意。クラブ活動などで登校する際は十分に気をつける。'], },
     { id:'loilo-winter-math5-10-dec30', cat:'hw', subject:'数学', thread:'数学', poster:'ロイロノート', title:'冬休みの宿題No.5〜10', date:'2026-12-30', dateLabel:'12/30(水) 20:00 提出', details:['ロイロ提出箱で募集中。合格期限は1/13(水)20:00。'], url:'https://loilonote.app/_/13601994?tab=submissionBox', hasLink:true },
