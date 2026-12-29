@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-29",
-  updateTime: "07:16",
+  updateTime: "09:13",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -4219,9 +4219,10 @@ window.CLASSROOM_DATA = {
     "title": "バスケ：2026年度新チーム方針",
     "dateLabel": "11/12(木) 掲載",
     "details": [
-      "先日の練習前に説明した新チーム方針を投稿で共有。本文・添付の掲載はなし。"
+      "先日の練習前に説明した新チーム方針を投稿で共有。チーム目標のPDFが添付されています。"
     ],
-    "url": "https://classroom.google.com/c/MzI3NTczNzQyMTQy/p/ODk4OTc1MjgwMjY5"
+    "url": "https://classroom.google.com/c/MzI3NTczNzQyMTQy/p/ODk4OTc1MjgwMjY5",
+    "hasLink": true
   },
   {
     "id": "library-committee-reading-circle-nov13",
