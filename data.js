@@ -8,7 +8,7 @@ window.CLASSROOM_DATA = {
   fetchCheckedISO: "2026-12-01",
   fetchCheckedTime: "17:01",
   updateISO: "2026-12-29",
-  updateTime: "11:08",
+  updateTime: "13:08",
   timetable: {
   "label": "12/7(月)〜12/12(土)・音楽会",
   "days": [
@@ -902,7 +902,7 @@ window.CLASSROOM_DATA = {
     { id:'mail-QC8FHoj7Im', cat:'no', subject:'行事', thread:'', poster:'保護者向けメール', posted:'12/8', mail:true, optional:true, title:'里山保全活動のお知らせ（再送）', date:'2027-01-17', dateLabel:'1/17(日)・申込12/20まで', details:['西生田キャンパスの里山保全活動。参加申込は12/20締切。終了後に焼き芋を用意。'], mailUrl:'https://object-storage.c3j1.conoha.io/v1/AUTH_adf35b4d7a594dd89ae73ed67cfc1169/jwu-j-net/QC8FHoYvib', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QC8FHoj7Im' },
     { id:'english-winter-dec8', cat:'hw', subject:'英語', thread:'英語', poster:'本木綾子', posted:'12/8', title:'英語：冬休み宿題と休み明けテスト', date:'2027-01-08', dateLabel:'1/8(金) 始業式 8:40まで', details:['新中問11章・12章・補講①。動詞活用を覚える（3学期にテスト）。','休み明けテストは新中問の宿題範囲から、最初の英語の授業内に実施。学力推移調査もあり。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/p/OTAyNjM5NzYwMzk1', hasLink:true },
     { id:'lost-property-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'西出春菜', posted:'12/9', title:'落とし物の展示・確認', date:'2026-12-18', dateLabel:'12/18(金) 朝まで', details:['生徒玄関に展示。貴重品は校務センターで確認。残ったものは終業式の大掃除で処分。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyODIzODcwNzYy' },
-    { id:'oc-key-dec9', cat:'no', subject:'英語', thread:'英語', poster:'Matthew Collins', posted:'12/9', title:'OCテストの解答を確認', dateLabel:'当面の間', details:['解答を確認し、質問があれば先生に尋ねる。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/p/OTAyODAwNTUxNDIz' },
+    { id:'oc-key-dec9', cat:'no', subject:'英語', thread:'英語', poster:'Matthew Collins', posted:'12/9', title:'OCテストの解答を確認', dateLabel:'当面の間', details:['解答を確認し、質問があれば先生に尋ねる。'], url:'https://classroom.google.com/c/ODU5Mzk5NTI1NzA5/p/OTAyODAwNTUxNDIz', hasLink:true },
     { id:'library-committee-dec9', cat:'no', subject:'学校', thread:'82回生', poster:'久保文香', posted:'12/8', title:'図書委員：自治の会の持ち物', date:'2026-12-09', dateLabel:'12/9(水) 自治の会', details:['生徒手帳とマニュアルを持参。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/ODk0MDgzNjMwNTY4' },
     { id:'winter-volunteer-rehearsal-dec8', cat:'no', subject:'学校', thread:'82回生', poster:'菊池菜々世', posted:'12/8', title:'ウインターボランティア：打ち合わせ・リハーサル', date:'2026-12-08', dateLabel:'12/8(火) 15:30・参加者', details:['自治会室で打ち合わせとリハーサル。手紙を渡すため必ず参加。参加できない場合は昼休みにプリントを受け取る。'], url:'https://classroom.google.com/c/ODU4NTUxNTUzOTEy/p/OTAyNjA3NzIxMjcw' },
     { id:'mail-QC89kpxDeg', cat:'no', subject:'学校', thread:'', poster:'保護者向けメール', posted:'12/8', mail:true, optional:true, title:'保護連2月研修会：親子の会話についての講演', date:'2027-02-02', dateLabel:'2/2(火) 14:00・申込12/21正午まで', details:['森吉弘先生による親子の会話をテーマにした講演会。2/2 14:00から私学会館4階講堂、入場無料。','希望者は学校が一括申込。保護者向けメール添付の学校申込フォームから12/21正午までに申し込む。'], mailUrl:'https://object-storage.c3j1.conoha.io/v1/AUTH_adf35b4d7a594dd89ae73ed67cfc1169/jwu-j-net/QC89koRLZc', mailPageUrl:'https://www.y.line-nt.com/linenet/member/jwu-j-net/Q2INSF1UQi/mail/QC89kpxDeg' },
@@ -4754,7 +4754,8 @@ window.CLASSROOM_DATA = {
       "プリント：二学期①品詞分類表、②動詞の活用、③動詞確認プリント、活用表練習プリント。",
       "豆プリント⑧〜⑬（⑫・⑬は最後の授業で配布）。活用表を何も見ずに書けるよう練習する。"
     ],
-    "url": "https://classroom.google.com/c/ODY0MDgzNTIwNTQ5/p/ODkxMzg2Mjk3OTY4"
+    "url": "https://classroom.google.com/c/ODY0MDgzNTIwNTQ5/p/ODkxMzg2Mjk3OTY4",
+    "hasLink": true
   },
   {
     "id": "menu-development-project-nov20",
